@@ -1,11 +1,5 @@
 [
   {
-    "id": "2026122102",
-    "title": "HET App V2.0.6 is out!",
-    "date": "December 21, 2026",
-    "content": "Hello HET family! A new update is ready. Here is what is new in V2.0.6:\n\n✅ Discuss this question\nIn Practice review and JAMB exam review, you can now tap \"Discuss this question\" under any question. The app opens the forum with your question already written. Check it and post.\n\n🤖 Smarter HET Assistant\nThe assistant now knows more about how to use the app. It can tell you your current status, answer more questions, and have a simple chat with you.\n\n🎓 First-time app tour\nNew users get a short tour when they open the app for the first time. It shows the main parts of the app in 5 quick steps. You can skip it, or open it again from Settings / Help.\n\n🔓 Log out button\nYou can now log out from Settings. Your scores and bookmarks stay on your phone.\n\n🛡️ Your saved data is safe. You will not lose your progress when you update.\n\n📲 Install the new version here: https://apploadstore.ibkdigitaltech.com/?app=451cb723-560d-4792-adef-b8c0e18dc116\n\nFound a problem or have an idea? Send us feedback in Settings / Help.\n\nHappy studying!"
-  },
-  {
     "id": "2026122201",
     "title": "JAMB lifts the mock exam selection cutoff",
     "date": "December 22, 2026",
@@ -22,5 +16,11 @@
     "title": "JAMB reopens admission portal for public universities until December 24",
     "date": "December 23, 2026",
     "content": "Universities have told candidates that JAMB has reopened the admission portal (CAPS) for all public universities.\nThe portal opened at 8:00 a.m. on Tuesday, December 22, 2026. It closes at 8:00 p.m. on Thursday, December 24, 2026.\nThis is for the 2026/2027 admission session. It gives public universities and candidates a last chance to finish pending admission work.\nIf you are waiting for admission:\n- Check your admission status on the JAMB e-Facility portal (efacility.jamb.gov.ng).\n- Accept your admission offer on CAPS if you have one.\n- Make sure your O'Level results are uploaded to your JAMB profile.\n- Do a change of course or institution on CAPS if your university asks for it.\nYour university may have its own earlier deadline. Do not wait for Thursday evening.\n\nApp tip: Open the news screen in the app to see all news items, not only the latest one."
+  },
+  {
+    "id": "2026122303",
+    "title": "Need help with your JAMB profile code? Use the contacts in Settings",
+    "date": "December 23, 2026",
+    "content": "Do you need a JAMB profile code? Do you want to get back your old JAMB profile code?\nThe HET team can help you.\nOpen Settings in the app and go to the contacts list. Message any of the contacts you see there.\nTell them what you need: a new profile code, or help to find your old one.\nDo not share your JAMB password with anyone."
   }
 ]
