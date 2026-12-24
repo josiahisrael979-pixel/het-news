@@ -47,12 +47,13 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-townvillage-meaning-local-geography": {
         "subtopicId": "geo-townvillage-meaning-local-geography",
-        "note": "Local geography is the study of the natural and human features of a particular locality and the relationships among them. A locality may be a village, town, neighbourhood or local government area.\n\nIT EXAMINES:\n- Location, boundaries, relief, drainage, climate and vegetation.\n- Land use, population, transport and economic activities.\n\nMETHODS:\nDirect observation, interviews, sketches, maps, photographs and simple measurements.\n\nIt helps people understand their immediate surroundings and identify local opportunities and problems, such as poor drainage, waste disposal, soil erosion and pressure on farmland.",
+        "note": "Local geography is the study of the natural and human features of a particular locality and the relationships among them. A locality may be a village, town, neighbourhood or local government area.\n\nIT EXAMINES:\n- Location, boundaries, relief, drainage, climate and vegetation.\n- Land use, population, transport and economic activities.\n\nMETHODS:\nDirect observation, interviews, sketches, maps, photographs and simple measurements.\n\nIt helps people understand their immediate surroundings and identify local opportunities and problems, such as poor drainage, waste disposal, soil erosion and pressure on farmland.\n\nA good local study ends with a simple report: a sketch map, tables of findings and clear suggestions. For example, a class may map waste dump sites in its area and suggest where bins should be placed. This makes geography useful in daily life.",
         "keyPoints": [
           "Studies a small, particular area.",
           "Covers natural and human features.",
           "Uses observation, interviews, maps and sketches.",
-          "Helps identify local problems and opportunities."
+          "Helps identify local problems and opportunities.",
+          "A local study ends with a sketch map and a simple report."
         ]
       },
       "geo-townvillage-village": {
@@ -79,12 +80,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-townvillage-socio-cultural-features": {
         "subtopicId": "geo-townvillage-socio-cultural-features",
-        "note": "Socio-cultural features are the human institutions, customs and shared practices that give a village its social character.\n\nEXAMPLES:\n- Family compounds, traditional leadership and age-grade associations.\n- Places of worship, schools, health centres and periodic markets.\n- Festivals, languages, crafts and systems of land ownership.\n\nIn many Nigerian communities, extended families live in related compounds and help one another with farming and building. A village market may hold on fixed days. These practices affect how people work, celebrate, settle disputes and make decisions.",
+        "note": "Socio-cultural features are the human institutions, customs and shared practices that give a village its social character.\n\nEXAMPLES:\n- Family compounds, traditional leadership and age-grade associations.\n- Places of worship, schools, health centres and periodic markets.\n- Festivals, languages, crafts and systems of land ownership.\n\nIn many Nigerian communities, extended families live in related compounds and help one another with farming and building. A village market may hold on fixed days. These practices affect how people work, celebrate, settle disputes and make decisions.\n\nSocio-cultural features are not fixed. New roads, schools, migration and modern law change them over time. A study should record both the old practices and the new ones, and show how they affect land use, settlement and work in the village.",
         "keyPoints": [
           "They are human-made customs and institutions.",
           "Extended families live and work together.",
           "Village markets may hold on set days.",
-          "Practices differ between communities."
+          "Practices differ between communities.",
+          "Socio-cultural features change over time."
         ]
       },
       "geo-townvillage-direction-location-physical": {
@@ -111,12 +113,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-townvillage-town-definition": {
         "subtopicId": "geo-townvillage-town-definition",
-        "note": "A town is a relatively large, compact settlement with many people and buildings and a wider range of services than a village.\n\nFEATURES:\n- Shops, markets, schools, health facilities, offices, workshops and transport services.\n- Many residents work in trade, administration, education, construction, manufacturing and services.\n- Farming may continue on the outskirts, but non-farm work is more important.\n\nNo single population figure defines a town, because legal and statistical rules differ between countries. Examples in Nigeria: Abeokuta, Ilorin and Onitsha.",
+        "note": "A town is a relatively large, compact settlement with many people and buildings and a wider range of services than a village.\n\nFEATURES:\n- Shops, markets, schools, health facilities, offices, workshops and transport services.\n- Many residents work in trade, administration, education, construction, manufacturing and services.\n- Farming may continue on the outskirts, but non-farm work is more important.\n\nNo single population figure defines a town, because legal and statistical rules differ between countries. Examples in Nigeria: Abeokuta, Ilorin and Onitsha.\n\nTowns are often grouped by function: market towns, administrative towns, industrial towns, port towns, resort towns and religious towns. Many Nigerian towns serve more than one function, which helps them to keep growing.",
         "keyPoints": [
           "A town is larger and denser than a village.",
           "It has many services and non-farm jobs.",
           "No single population figure defines a town.",
-          "Examples: Abeokuta, Ilorin, Onitsha."
+          "Examples: Abeokuta, Ilorin, Onitsha.",
+          "Towns may be market, administrative, industrial, port or resort towns."
         ]
       },
       "geo-townvillage-physical-features-town": {
@@ -132,37 +135,40 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-townvillage-socio-cultural-features2": {
         "subtopicId": "geo-townvillage-socio-cultural-features2",
-        "note": "Socio-cultural features of a town are the institutions, services, traditions and social life of its people.\n\nEXAMPLES:\n- Residential areas, schools, hospitals, markets and places of worship.\n- Government offices, recreation centres, cultural centres and transport terminals.\n\nTowns often have people of different ethnic, language and religious groups. This brings many foods, festivals, occupations and associations. Income and access to services may differ between areas. A town may have an old centre with older markets beside newer estates. These features change as population grows and migrants arrive.",
+        "note": "Socio-cultural features of a town are the institutions, services, traditions and social life of its people.\n\nEXAMPLES:\n- Residential areas, schools, hospitals, markets and places of worship.\n- Government offices, recreation centres, cultural centres and transport terminals.\n\nTowns often have people of different ethnic, language and religious groups. This brings many foods, festivals, occupations and associations. Income and access to services may differ between areas. A town may have an old centre with older markets beside newer estates. These features change as population grows and migrants arrive.\n\nTown planners must provide land and services for all these groups. If housing, water, transport and waste services do not keep pace with growth, slums and pressure on facilities appear. Good planning protects both old cultural sites and the health of residents.",
         "keyPoints": [
           "Towns have many institutions and services.",
           "People are culturally diverse.",
           "Living standards differ between areas.",
-          "Features change as towns grow."
+          "Features change as towns grow.",
+          "Planning is needed so services keep pace with growth."
         ]
       },
       "geo-townvillage-direction-location-physical2": {
         "subtopicId": "geo-townvillage-direction-location-physical2",
-        "note": "Town features are located with street names, landmarks, addresses, grid references and cardinal directions.\n\nExample: a railway station may be west of the central market; a hospital may be north of a major road junction. Physical features like a lagoon, hill or stream, and cultural features like schools and offices, can serve as reference points.\n\nMAP TOOLS:\n- Symbols explained in a key.\n- A north arrow for direction.\n- A scale to estimate distance.\n\nTo describe a route, give the start, direction, turns and landmarks.",
+        "note": "Town features are located with street names, landmarks, addresses, grid references and cardinal directions.\n\nExample: a railway station may be west of the central market; a hospital may be north of a major road junction. Physical features like a lagoon, hill or stream, and cultural features like schools and offices, can serve as reference points.\n\nMAP TOOLS:\n- Symbols explained in a key.\n- A north arrow for direction.\n- A scale to estimate distance.\n\nTo describe a route, give the start, direction, turns and landmarks.\n\nTo give the direction of one feature from another, draw a straight line between them and read the angle with a protractor. Bearings are measured clockwise from north in degrees. For example, a market 90° from a school is due east of it.\n\n<svg viewBox=\"0 0 260 170\" width=\"260\" height=\"170\" role=\"img\" aria-label=\"Cardinal directions\">\n<rect width=\"260\" height=\"170\" fill=\"#f7fbfd\"/>\n<circle cx=\"130\" cy=\"88\" r=\"52\" fill=\"none\" stroke=\"#90a4ae\"/>\n<line x1=\"130\" y1=\"36\" x2=\"130\" y2=\"140\" stroke=\"#455a64\" stroke-width=\"2\"/>\n<line x1=\"78\" y1=\"88\" x2=\"182\" y2=\"88\" stroke=\"#455a64\" stroke-width=\"2\"/>\n<polygon points=\"130,28 122,50 138,50\" fill=\"#c0392b\"/>\n<text x=\"130\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#c0392b\">N</text>\n<text x=\"130\" y=\"158\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1f3d4a\">S</text>\n<text x=\"192\" y=\"92\" font-size=\"13\" font-weight=\"bold\" fill=\"#1f3d4a\">E</text>\n<text x=\"52\" y=\"92\" font-size=\"13\" font-weight=\"bold\" fill=\"#1f3d4a\">W</text>\n<text x=\"130\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" fill=\"#607d8b\">90°</text>\n</svg>",
         "keyPoints": [
           "Landmarks help to locate features.",
           "Maps use symbols and a key.",
           "A scale estimates distance.",
-          "Route descriptions need a start and turns."
+          "Route descriptions need a start and turns.",
+          "Use a protractor to find bearing from north."
         ]
       },
       "geo-townvillage-functions-economic-activities": {
         "subtopicId": "geo-townvillage-functions-economic-activities",
-        "note": "The physical setting and built features of a town shape the work people do.\n\nINFLUENCES:\n- A navigable river or coast supports fishing, shipping and port jobs.\n- A road or rail junction encourages wholesale trade, warehousing and transport.\n- Fertile land nearby supports market gardening.\n- Mineral deposits attract processing.\n- Universities and markets create demand for housing, food, printing and transport.\n\nExample: in Port Harcourt, port facilities and oil firms support transport, commerce and services. These links depend on investment, access and environment.",
+        "note": "The physical setting and built features of a town shape the work people do.\n\nINFLUENCES:\n- A navigable river or coast supports fishing, shipping and port jobs.\n- A road or rail junction encourages wholesale trade, warehousing and transport.\n- Fertile land nearby supports market gardening.\n- Mineral deposits attract processing.\n- Universities and markets create demand for housing, food, printing and transport.\n\nExample: in Port Harcourt, port facilities and oil firms support transport, commerce and services. These links depend on investment, access and environment.\n\nTowns also depend on their surrounding countryside. Villages supply food, labour and raw materials, while the town provides markets, schools, clinics, banks and paid work. A town that loses this link, or whose main industry closes, may lose jobs and people.",
         "keyPoints": [
           "Ports encourage shipping and fishing.",
           "Junctions encourage trade and transport.",
           "Institutions create demand for services.",
-          "Access and investment also matter."
+          "Access and investment also matter.",
+          "Towns and their surrounding villages depend on each other."
         ]
       },
       "geo-townvillage-differences-town-village": {
         "subtopicId": "geo-townvillage-differences-town-village",
-        "note": "TOWN:\n- Denser buildings, more roads, bigger markets.\n- Many schools, hospitals, banks and offices.\n- Mainly trade, manufacturing, transport and services.\n\nVILLAGE:\n- Smaller and more open.\n- Work tied to farming, fishing and livestock.\n- Houses may be scattered with farms nearby.\n\nThe boundary is not always sharp. Villages may have important cultural institutions, and some towns keep strong farming links.",
+        "note": "TOWN:\n- Denser buildings, more roads, bigger markets.\n- Many schools, hospitals, banks and offices.\n- Mainly trade, manufacturing, transport and services.\n\nVILLAGE:\n- Smaller and more open.\n- Work tied to farming, fishing and livestock.\n- Houses may be scattered with farms nearby.\n\nThe boundary is not always sharp. Villages may have important cultural institutions, and some towns keep strong farming links.\n\nSize alone can mislead. A large farming village may hold more people than a small service town. So compare the functions people perform, the range of services present and how land is used, not only the number of houses.",
         "keyPoints": [
           "Towns are bigger and denser.",
           "Towns have more services.",
@@ -185,12 +191,13 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-lga-definition-local-government": {
         "subtopicId": "geo-lga-definition-local-government",
-        "note": "A Local Government Area (LGA) is an administrative division of a state, made to bring government and public services closer to people. It is the third tier of government in Nigeria, below the federal and state governments.\n\nEach LGA has a headquarters and a local government council, usually headed by a chairman. The council maintains local roads, provides markets and motor parks, manages some health and sanitation services, and registers births and deaths.\n\nNigeria has 768 LGAs in its 36 states. The FCT has 6 area councils, making 774 in all.",
+        "note": "A Local Government Area (LGA) is an administrative division of a state, made to bring government and public services closer to people. It is the third tier of government in Nigeria, below the federal and state governments.\n\nEach LGA has a headquarters and a local government council, usually headed by a chairman. The council maintains local roads, provides markets and motor parks, manages some health and sanitation services, and registers births and deaths.\n\nNigeria has 768 LGAs in its 36 states. The FCT has 6 area councils, making 774 in all.\n\nLGAs are run by elected councils headed by a chairman, with councillors for wards. The council gets money from the Federation Account, from the state and from its own local revenues, such as rates and market fees. It plans and carries out projects for the people in its area.",
         "keyPoints": [
           "LGA is the third tier of government.",
           "It has a headquarters and a council headed by a chairman.",
           "LGAs maintain roads, markets and sanitation.",
-          "There are 768 LGAs and 6 FCT area councils."
+          "There are 768 LGAs and 6 FCT area councils.",
+          "Councils have a chairman and ward councillors."
         ]
       },
       "geo-lga-brief-description-local": {
@@ -217,12 +224,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-lga-state-definition": {
         "subtopicId": "geo-lga-state-definition",
-        "note": "A state is a federating unit in a federal system. It has its own government, legislature and institutions, but shares constitutional powers with the Federal Government.\n\nLagos State is one of Nigeria's 36 states. It lies in the south-west, with its capital at Ikeja. It was created on 27 May 1967. It borders Ogun State to the north and east, the Republic of Benin to the west, and the Atlantic Ocean to the south.\n\nLagos has 20 LGAs and 37 Local Council Development Areas (LCDAs) created by the state.",
+        "note": "A state is a federating unit in a federal system. It has its own government, legislature and institutions, but shares constitutional powers with the Federal Government.\n\nLagos State is one of Nigeria's 36 states. It lies in the south-west, with its capital at Ikeja. It was created on 27 May 1967. It borders Ogun State to the north and east, the Republic of Benin to the west, and the Atlantic Ocean to the south.\n\nLagos has 20 LGAs and 37 Local Council Development Areas (LCDAs) created by the state.\n\nStates share powers with the Federal Government. They make state laws, run schools, hospitals, roads and state courts, and set up LCDAs where they need more local units. A state also has three arms of government: the executive, the legislature and the judiciary.",
         "keyPoints": [
           "A state is a unit of a federation.",
           "It has its own government and legislature.",
           "Lagos State was created on 27 May 1967.",
-          "Lagos capital is Ikeja; it has 20 LGAs and 37 LCDAs."
+          "Lagos capital is Ikeja; it has 20 LGAs and 37 LCDAs.",
+          "States have three arms: executive, legislature and judiciary."
         ]
       },
       "geo-lga-case-study-lagos": {
@@ -294,7 +302,7 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-planets-position-earth-relation": {
         "subtopicId": "geo-planets-position-earth-relation",
-        "note": "Earth is the third planet from the Sun, between Venus and Mars. It is about 150 million km from the Sun.\n\nThe other planets are visible because they reflect sunlight. Their positions in the sky change as they move round the Sun and as Earth moves along its own orbit.\n\nEarth is the only known planet with life because it has the right distance from the Sun (so water stays liquid), air to breathe and an atmosphere that protects living things.",
+        "note": "Earth is the third planet from the Sun, between Venus and Mars. It is about 150 million km from the Sun.\n\nThe other planets are visible because they reflect sunlight. Their positions in the sky change as they move round the Sun and as Earth moves along its own orbit.\n\nEarth is the only known planet with life because it has the right distance from the Sun (so water stays liquid), air to breathe and an atmosphere that protects living things.\n\nThe eight planets, in order from the Sun, are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. The inner planets are rocky; the outer planets are much larger gas and ice giants. Earth is the only one known to have liquid water on its surface.\n\n<svg viewBox=\"0 0 340 130\" width=\"340\" height=\"130\" role=\"img\" aria-label=\"Order of the planets from the Sun\">\n<rect width=\"340\" height=\"130\" fill=\"#0b1026\"/>\n<circle cx=\"30\" cy=\"62\" r=\"26\" fill=\"#ffd54f\"/>\n<text x=\"30\" y=\"66\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#5d4037\">Sun</text>\n<circle cx=\"76\" cy=\"60\" r=\"5\" fill=\"#b0bec5\"/>\n<circle cx=\"96\" cy=\"60\" r=\"7\" fill=\"#ffe0b2\"/>\n<circle cx=\"118\" cy=\"60\" r=\"8\" fill=\"#64b5f6\" stroke=\"#ffffff\" stroke-width=\"1.5\"/>\n<circle cx=\"140\" cy=\"60\" r=\"6\" fill=\"#e57373\"/>\n<circle cx=\"178\" cy=\"60\" r=\"14\" fill=\"#ffb74d\"/>\n<circle cx=\"216\" cy=\"60\" r=\"12\" fill=\"#fff59d\"/>\n<ellipse cx=\"216\" cy=\"60\" rx=\"21\" ry=\"5\" fill=\"none\" stroke=\"#fff59d\" stroke-width=\"1.5\"/>\n<circle cx=\"252\" cy=\"60\" r=\"9\" fill=\"#81deea\"/>\n<circle cx=\"284\" cy=\"60\" r=\"9\" fill=\"#5c6bc0\"/>\n<text x=\"118\" y=\"40\" text-anchor=\"middle\" font-size=\"9\" fill=\"#ffffff\">Earth</text>\n<text x=\"170\" y=\"110\" text-anchor=\"middle\" font-size=\"9\" fill=\"#ffffff\">Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune</text>\n<text x=\"170\" y=\"124\" text-anchor=\"middle\" font-size=\"9\" fill=\"#b0bec5\">Planets shine by reflected sunlight.</text>\n</svg>",
         "keyPoints": [
           "Earth is the third planet.",
           "It lies between Venus and Mars.",
@@ -339,12 +347,13 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-rotrev-movement-earth": {
         "subtopicId": "geo-rotrev-movement-earth",
-        "note": "The Earth has two main movements: rotation and revolution. Rotation is the spinning of the Earth on its imaginary axis. Revolution is its movement around the Sun.\n\nEFFECTS:\n- Rotation causes day and night and differences in local time.\n- Revolution, with the tilt of the Earth's axis, causes the seasons and changes in day length.\n\nEarth's axis is an imaginary line through the North Pole and South Pole. It is tilted at about 23.5 degrees from a line perpendicular to the plane of its orbit.",
+        "note": "The Earth has two main movements: rotation and revolution. Rotation is the spinning of the Earth on its imaginary axis. Revolution is its movement around the Sun.\n\nEFFECTS:\n- Rotation causes day and night and differences in local time.\n- Revolution, with the tilt of the Earth's axis, causes the seasons and changes in day length.\n\nEarth's axis is an imaginary line through the North Pole and South Pole. It is tilted at about 23.5 degrees from a line perpendicular to the plane of its orbit.\n\nThe two movements happen at the same time. The Earth spins once in about 24 hours while it travels along its orbit, so the side facing the Sun changes slowly through the year. This makes the length of day and night vary with the season.\n\n<svg viewBox=\"0 0 330 172\" width=\"330\" height=\"172\" role=\"img\" aria-label=\"Rotation and revolution of the Earth\">\n<rect width=\"330\" height=\"172\" fill=\"#f7fbfd\"/>\n<circle cx=\"70\" cy=\"70\" r=\"40\" fill=\"#d6ecf7\" stroke=\"#2b6f8a\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"22\" x2=\"70\" y2=\"118\" stroke=\"#2b6f8a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<path d=\"M 100 40 Q 122 70 100 100\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"3\"/>\n<polygon points=\"100,100 92,94 103,90\" fill=\"#c0392b\"/>\n<text x=\"70\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1f3d4a\">ROTATION</text>\n<text x=\"70\" y=\"151\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f3d4a\">spins on axis (24 h)</text>\n<text x=\"70\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f3d4a\">gives day and night</text>\n<circle cx=\"245\" cy=\"70\" r=\"16\" fill=\"#f6c343\" stroke=\"#c98f00\" stroke-width=\"2\"/>\n<ellipse cx=\"245\" cy=\"70\" rx=\"75\" ry=\"42\" fill=\"none\" stroke=\"#7f8c8d\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<circle cx=\"300\" cy=\"50\" r=\"13\" fill=\"#5dade2\" stroke=\"#1b6ca8\" stroke-width=\"2\"/>\n<text x=\"245\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1f3d4a\">REVOLUTION</text>\n<text x=\"245\" y=\"151\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f3d4a\">moves round the Sun</text>\n<text x=\"245\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f3d4a\">(365 days) gives seasons</text>\n</svg>",
         "keyPoints": [
           "Two main movements: rotation and revolution.",
           "Rotation causes day and night.",
           "Revolution with axial tilt causes seasons.",
-          "Axis tilt is about 23.5 degrees."
+          "Axis tilt is about 23.5 degrees.",
+          "Rotation and revolution happen at the same time."
         ]
       },
       "geo-rotrev-rotation-earth": {
@@ -360,22 +369,24 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-rotrev-revolution-earth": {
         "subtopicId": "geo-rotrev-revolution-earth",
-        "note": "Revolution is the movement of the Earth around the Sun along a slightly elliptical orbit. One revolution takes about 365¼ days.\n\nThe extra quarter day is why a leap year has 366 days, with an extra day in February. The axis stays tilted in nearly the same direction as the Earth moves, so different parts of the Earth get different amounts of sunlight during the year. This causes the seasons.\n\nWhen the Northern Hemisphere tilts towards the Sun, it gets more direct sunlight and longer days. At the same time, the Southern Hemisphere has winter conditions.",
+        "note": "Revolution is the movement of the Earth around the Sun along a slightly elliptical orbit. One revolution takes about 365¼ days.\n\nThe extra quarter day is why a leap year has 366 days, with an extra day in February. The axis stays tilted in nearly the same direction as the Earth moves, so different parts of the Earth get different amounts of sunlight during the year. This causes the seasons.\n\nWhen the Northern Hemisphere tilts towards the Sun, it gets more direct sunlight and longer days. At the same time, the Southern Hemisphere has winter conditions.\n\nThe dates when day and night are equal are called the equinoxes, about 21 March and 23 September. The dates when the Sun is highest or lowest are the solstices, about 21 June and 22 December. Between them the seasons change.",
         "keyPoints": [
           "Earth moves around the Sun.",
           "Takes about 365¼ days.",
           "Leap year adds a day in February.",
-          "Tilt of the axis causes seasons."
+          "Tilt of the axis causes seasons.",
+          "Equinoxes and solstices mark the turning points of the year."
         ]
       },
       "geo-rotrev-differences-rotation-revolution": {
         "subtopicId": "geo-rotrev-differences-rotation-revolution",
-        "note": "ROTATION:\n- Spinning of the Earth on its own axis.\n- Takes about 24 hours.\n- Causes day and night and local time differences.\n- Different parts of Earth face the Sun in turn.\n\nREVOLUTION:\n- Movement of the Earth around the Sun along an orbit.\n- Takes about 365¼ days.\n- With the tilt of the axis, causes seasons and changes in day length.\n- The Earth changes position along its orbit.",
+        "note": "ROTATION:\n- Spinning of the Earth on its own axis.\n- Takes about 24 hours.\n- Causes day and night and local time differences.\n- Different parts of Earth face the Sun in turn.\n\nREVOLUTION:\n- Movement of the Earth around the Sun along an orbit.\n- Takes about 365¼ days.\n- With the tilt of the axis, causes seasons and changes in day length.\n- The Earth changes position along its orbit.\n\nRemember it this way: rotation is a spin on the spot, giving one day; revolution is a journey round the Sun, giving one year. Rotation also causes tides when the Moon and Sun pull on the Earth, and revolution with axial tilt gives the seasons.",
         "keyPoints": [
           "Rotation is on its axis; about 24 hours.",
           "Revolution is around the Sun; about 365¼ days.",
           "Rotation gives day and night.",
-          "Revolution with tilt gives seasons."
+          "Revolution with tilt gives seasons.",
+          "Rotation gives a day; revolution gives a year."
         ]
       },
       "geo-rotrev-eclipse-dawn-twilight": {
@@ -425,22 +436,24 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-latlong-differences-meridian-parallels": {
         "subtopicId": "geo-latlong-differences-meridian-parallels",
-        "note": "MERIDIANS (longitude):\n- Run from the North Pole to the South Pole.\n- Are semicircles of equal length.\n- Meet at both poles.\n- Measure distance east or west of Greenwich.\n\nPARALLELS (latitude):\n- Run east to west around the Earth.\n- Are complete circles that never meet.\n- Get smaller towards the poles; the Equator is the largest.\n- Measure distance north or south of the Equator.\n\nBoth are imaginary lines used to locate places. Together they form the grid that gives the position of settlements, rivers, mountains and other features.",
+        "note": "MERIDIANS (longitude):\n- Run from the North Pole to the South Pole.\n- Are semicircles of equal length.\n- Meet at both poles.\n- Measure distance east or west of Greenwich.\n\nPARALLELS (latitude):\n- Run east to west around the Earth.\n- Are complete circles that never meet.\n- Get smaller towards the poles; the Equator is the largest.\n- Measure distance north or south of the Equator.\n\nBoth are imaginary lines used to locate places. Together they form the grid that gives the position of settlements, rivers, mountains and other features.\n\nKey values to know: the Equator is 0° latitude, the Tropic of Cancer is 23.5°N, the Tropic of Capricorn is 23.5°S, and the Greenwich Meridian is 0° longitude. The Earth turns through 15° every hour, so longitude also fixes local time.\n\n<svg viewBox=\"0 0 330 200\" width=\"330\" height=\"200\" role=\"img\" aria-label=\"Lines of latitude and longitude on a globe\">\n<rect width=\"330\" height=\"200\" fill=\"#f7fbfd\"/>\n<circle cx=\"110\" cy=\"92\" r=\"70\" fill=\"#e8f4fa\" stroke=\"#2b6f8a\" stroke-width=\"2\"/>\n<path d=\"M 40 92 Q 110 60 180 92\" fill=\"none\" stroke=\"#8e44ad\" stroke-width=\"2\"/>\n<path d=\"M 40 92 Q 110 124 180 92\" fill=\"none\" stroke=\"#8e44ad\" stroke-width=\"2\"/>\n<line x1=\"40\" y1=\"92\" x2=\"180\" y2=\"92\" stroke=\"#8e44ad\" stroke-width=\"2\"/>\n<path d=\"M 50 64 Q 110 46 170 64\" fill=\"none\" stroke=\"#8e44ad\" stroke-width=\"1.5\"/>\n<path d=\"M 50 120 Q 110 138 170 120\" fill=\"none\" stroke=\"#8e44ad\" stroke-width=\"1.5\"/>\n<line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"162\" stroke=\"#c0392b\" stroke-width=\"2.5\"/>\n<ellipse cx=\"110\" cy=\"92\" rx=\"35\" ry=\"70\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2\"/>\n<text x=\"190\" y=\"45\" font-size=\"11\" fill=\"#c0392b\">Meridian (longitude)</text>\n<text x=\"190\" y=\"80\" font-size=\"11\" fill=\"#8e44ad\">Parallels (latitude)</text>\n<text x=\"190\" y=\"102\" font-size=\"11\" fill=\"#1f3d4a\">Equator = 0° latitude</text>\n<text x=\"190\" y=\"118\" font-size=\"11\" fill=\"#1f3d4a\">Greenwich = 0° longitude</text>\n<text x=\"165\" y=\"190\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f3d4a\">Meridians meet at the poles; parallels never meet.</text>\n</svg>",
         "keyPoints": [
           "Meridians run north-south; parallels run east-west.",
           "Meridians are equal semicircles meeting at the poles.",
           "Parallels never meet and shrink towards the poles.",
-          "Together they form the location grid."
+          "Together they form the location grid.",
+          "Greenwich is 0° longitude; Equator is 0° latitude."
         ]
       },
       "geo-latlong-similarities-differences-lines": {
         "subtopicId": "geo-latlong-similarities-differences-lines",
-        "note": "SIMILARITIES:\n- Both are imaginary lines drawn on globes and maps.\n- Both are measured in degrees, minutes and seconds.\n- Both are used together to find the exact position of a place.\n\nDIFFERENCES:\n- Lines of latitude run east-west and measure distance north or south of the Equator.\n- Lines of longitude run north-south and measure distance east or west of Greenwich.\n- Latitudes are parallel circles of unequal size; longitudes are equal semicircles that meet at the poles.\n- Latitude helps to describe climatic zones; longitude is needed for local time.",
+        "note": "SIMILARITIES:\n- Both are imaginary lines drawn on globes and maps.\n- Both are measured in degrees, minutes and seconds.\n- Both are used together to find the exact position of a place.\n\nDIFFERENCES:\n- Lines of latitude run east-west and measure distance north or south of the Equator.\n- Lines of longitude run north-south and measure distance east or west of Greenwich.\n- Latitudes are parallel circles of unequal size; longitudes are equal semicircles that meet at the poles.\n- Latitude helps to describe climatic zones; longitude is needed for local time.\n\nBoth are drawn at regular intervals of 15° or 5° on many maps. To give the position of a place, state latitude first, then longitude, for example Lagos at about 6.5°N, 3.4°E. The graticule, or grid, is the network formed by the two sets of lines.",
         "keyPoints": [
           "Both are imaginary lines.",
           "Both are measured in degrees.",
           "Latitude runs east-west; longitude runs north-south.",
-          "Latitude gives climate zones; longitude gives time."
+          "Latitude gives climate zones; longitude gives time.",
+          "Give latitude first, then longitude, e.g. Lagos 6.5°N, 3.4°E."
         ]
       },
       "geo-latlong-great-circles-small": {
@@ -489,42 +502,46 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-structure-introduction": {
         "subtopicId": "geo-structure-introduction",
-        "note": "The Earth can be studied as a set of outer spheres (atmosphere, hydrosphere, lithosphere and biosphere) and internal layers (crust, mantle and core).\n\nThe outer spheres carry air, water, land and life, and they interact. The internal layers build the land and cause slow movements that shape the surface. This topic studies these parts and how they work together.",
+        "note": "The Earth can be studied as a set of outer spheres (atmosphere, hydrosphere, lithosphere and biosphere) and internal layers (crust, mantle and core).\n\nThe outer spheres carry air, water, land and life, and they interact. The internal layers build the land and cause slow movements that shape the surface. This topic studies these parts and how they work together.\n\nThis topic has two sides: the internal structure of the Earth (crust, mantle and core) and the outer spheres that form our surroundings. Studying them together helps to explain earthquakes, volcanoes, the water cycle, climate and life on the surface.",
         "keyPoints": [
           "Earth has four outer spheres.",
           "Earth has three internal layers.",
           "The parts interact.",
-          "Internal processes shape the surface."
+          "Internal processes shape the surface.",
+          "Internal structure and outer spheres work together."
         ]
       },
       "geo-structure-major-spheres-earth": {
         "subtopicId": "geo-structure-major-spheres-earth",
-        "note": "The Earth is divided into four interacting spheres:\n\n- Atmosphere: the layer of gases around Earth, mainly nitrogen and oxygen. It gives the air living things need, helps control temperature and makes weather.\n- Hydrosphere: all the water on Earth, such as oceans, rivers, lakes, groundwater, glaciers and water vapour.\n- Lithosphere: the rigid outer part of Earth, made of the crust and the uppermost mantle. It gives land, rocks and minerals.\n- Biosphere: all living organisms and the parts of the other spheres where life exists. Examples are forests, grasslands, oceans and farmland.",
+        "note": "The Earth is divided into four interacting spheres:\n\n- Atmosphere: the layer of gases around Earth, mainly nitrogen and oxygen. It gives the air living things need, helps control temperature and makes weather.\n- Hydrosphere: all the water on Earth, such as oceans, rivers, lakes, groundwater, glaciers and water vapour.\n- Lithosphere: the rigid outer part of Earth, made of the crust and the uppermost mantle. It gives land, rocks and minerals.\n- Biosphere: all living organisms and the parts of the other spheres where life exists. Examples are forests, grasslands, oceans and farmland.\n\nThe other part of the lithosphere is the asthenosphere below it, a soft layer on which the plates move. The atmosphere is held by gravity and gets thinner with height. The hydrosphere covers about 71% of the Earth's surface, mostly as salty ocean water.\n\n<svg viewBox=\"0 0 320 175\" width=\"320\" height=\"175\" role=\"img\" aria-label=\"Four spheres of the Earth\">\n<rect width=\"320\" height=\"175\" fill=\"#f7fbfd\"/>\n<rect x=\"15\" y=\"15\" width=\"130\" height=\"48\" rx=\"8\" fill=\"#e3f2fd\" stroke=\"#1565c0\"/>\n<text x=\"80\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0d47a1\">Atmosphere</text>\n<text x=\"80\" y=\"50\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0d47a1\">air and gases</text>\n<rect x=\"175\" y=\"15\" width=\"130\" height=\"48\" rx=\"8\" fill=\"#e0f2f1\" stroke=\"#00695c\"/>\n<text x=\"240\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#004d40\">Hydrosphere</text>\n<text x=\"240\" y=\"50\" text-anchor=\"middle\" font-size=\"10\" fill=\"#004d40\">water</text>\n<rect x=\"15\" y=\"110\" width=\"130\" height=\"48\" rx=\"8\" fill=\"#efebe9\" stroke=\"#5d4037\"/>\n<text x=\"80\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#3e2723\">Lithosphere</text>\n<text x=\"80\" y=\"145\" text-anchor=\"middle\" font-size=\"10\" fill=\"#3e2723\">land and rocks</text>\n<rect x=\"175\" y=\"110\" width=\"130\" height=\"48\" rx=\"8\" fill=\"#e8f5e9\" stroke=\"#2e7d32\"/>\n<text x=\"240\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1b5e20\">Biosphere</text>\n<text x=\"240\" y=\"145\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1b5e20\">living things</text>\n<line x1=\"145\" y1=\"40\" x2=\"175\" y2=\"40\" stroke=\"#607d8b\" stroke-width=\"2\"/>\n<line x1=\"145\" y1=\"134\" x2=\"175\" y2=\"134\" stroke=\"#607d8b\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"63\" x2=\"80\" y2=\"110\" stroke=\"#607d8b\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"63\" x2=\"240\" y2=\"110\" stroke=\"#607d8b\" stroke-width=\"2\"/>\n<text x=\"160\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" fill=\"#455a64\">all four interact</text>\n</svg>",
         "keyPoints": [
           "Atmosphere is the layer of gases.",
           "Hydrosphere is all the water on Earth.",
           "Lithosphere is the crust and uppermost mantle.",
-          "Biosphere is the zone of life."
+          "Biosphere is the zone of life.",
+          "The water covers about 71% of the Earth's surface."
         ]
       },
       "geo-structure-relationship-within-four": {
         "subtopicId": "geo-structure-relationship-within-four",
-        "note": "The four spheres are joined by the movement of matter and energy. A change in one sphere can affect the others.\n\nEXAMPLES:\n- Water evaporates from oceans and rivers in the hydrosphere, enters the atmosphere as vapour, and returns as rain. Rain affects soil moisture in the lithosphere and supplies plants and animals in the biosphere.\n- Plants take water and minerals from the soil and carbon dioxide from the air. They make food and release oxygen. Animals eat plants or other animals and exchange gases with the atmosphere.\n- In Nigeria, heavy rain can cause floods that change rivers and affect settlements, farms and wildlife.",
+        "note": "The four spheres are joined by the movement of matter and energy. A change in one sphere can affect the others.\n\nEXAMPLES:\n- Water evaporates from oceans and rivers in the hydrosphere, enters the atmosphere as vapour, and returns as rain. Rain affects soil moisture in the lithosphere and supplies plants and animals in the biosphere.\n- Plants take water and minerals from the soil and carbon dioxide from the air. They make food and release oxygen. Animals eat plants or other animals and exchange gases with the atmosphere.\n- In Nigeria, heavy rain can cause floods that change rivers and affect settlements, farms and wildlife.\n\nThe links also carry unwanted materials. Smoke and dust from factories affect the atmosphere, acid rain falls on soil and plants, and eroded soil enters rivers. Thus damage to one sphere spreads to the others, which is why conservation protects whole systems.\n\n<svg viewBox=\"0 0 320 180\" width=\"320\" height=\"180\" role=\"img\" aria-label=\"Water cycle between the spheres\">\n<rect width=\"320\" height=\"180\" fill=\"#f7fbfd\"/>\n<path d=\"M 0 130 Q 60 95 120 130 T 240 130 T 320 125 L 320 180 L 0 180 Z\" fill=\"#c8e6c9\" stroke=\"#2e7d32\"/>\n<rect x=\"0\" y=\"150\" width=\"320\" height=\"30\" fill=\"#81d4fa\"/>\n<text x=\"20\" y=\"170\" font-size=\"10\" fill=\"#01579b\">Ocean</text>\n<text x=\"230\" y=\"160\" font-size=\"10\" fill=\"#1b5e20\">Land</text>\n<circle cx=\"265\" cy=\"35\" r=\"18\" fill=\"#ffe082\" stroke=\"#f9a825\"/>\n<ellipse cx=\"130\" cy=\"40\" rx=\"38\" ry=\"15\" fill=\"#eceff1\" stroke=\"#90a4ae\"/>\n<ellipse cx=\"175\" cy=\"48\" rx=\"30\" ry=\"12\" fill=\"#eceff1\" stroke=\"#90a4ae\"/>\n<path d=\"M 60 145 C 60 100 100 80 120 55\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<polygon points=\"120,55 113,64 124,66\" fill=\"#1565c0\"/>\n<text x=\"60\" y=\"105\" font-size=\"10\" fill=\"#0d47a1\">evaporation</text>\n<path d=\"M 145 62 L 200 135\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n<polygon points=\"200,135 192,131 199,125\" fill=\"#1565c0\"/>\n<text x=\"168\" y=\"96\" font-size=\"10\" fill=\"#0d47a1\">rain</text>\n<path d=\"M 55 165 Q 90 155 120 168\" fill=\"none\" stroke=\"#01579b\" stroke-width=\"2\"/>\n<text x=\"120\" y=\"145\" font-size=\"10\" fill=\"#01579b\">water returns to the sea</text>\n</svg>",
         "keyPoints": [
           "Spheres are linked by matter and energy.",
           "Water moves between hydrosphere and atmosphere.",
           "Rain feeds soil and living things.",
-          "Floods show the spheres acting together."
+          "Floods show the spheres acting together.",
+          "Damage to one sphere spreads to the others."
         ]
       },
       "geo-structure-structure-earth": {
         "subtopicId": "geo-structure-structure-earth",
-        "note": "The Earth has three internal layers: the crust, the mantle and the core.\n\n- Crust: the thin, solid outer layer. It forms the continents and ocean floors. Continental crust is thicker and less dense than oceanic crust. The crust and the rigid uppermost mantle form the lithosphere.\n- Mantle: below the crust, to about 2,900 km deep. It is hot solid rock that can flow very slowly and helps move tectonic plates.\n- Core: mainly iron and nickel. It has a liquid outer core and a solid inner core. Moving molten metal in the outer core makes the Earth's magnetic field.\n\nTemperature and pressure rise towards the centre of the Earth.",
+        "note": "The Earth has three internal layers: the crust, the mantle and the core.\n\n- Crust: the thin, solid outer layer. It forms the continents and ocean floors. Continental crust is thicker and less dense than oceanic crust. The crust and the rigid uppermost mantle form the lithosphere.\n- Mantle: below the crust, to about 2,900 km deep. It is hot solid rock that can flow very slowly and helps move tectonic plates.\n- Core: mainly iron and nickel. It has a liquid outer core and a solid inner core. Moving molten metal in the outer core makes the Earth's magnetic field.\n\nTemperature and pressure rise towards the centre of the Earth.\n\nThe crust is the thinnest layer, from about 5 km under the oceans to about 70 km under mountains. The mantle is about 2,900 km thick, and the core about 3,400 km. The whole Earth has a radius of about 6,371 km.\n\n<svg viewBox=\"0 0 330 200\" width=\"330\" height=\"200\" role=\"img\" aria-label=\"Internal layers of the Earth\">\n<rect width=\"330\" height=\"200\" fill=\"#f7fbfd\"/>\n<circle cx=\"105\" cy=\"98\" r=\"85\" fill=\"#8d6e63\" stroke=\"#4e342e\" stroke-width=\"2\"/>\n<circle cx=\"105\" cy=\"98\" r=\"72\" fill=\"#e57373\" stroke=\"#7b241c\" stroke-width=\"1.5\"/>\n<circle cx=\"105\" cy=\"98\" r=\"42\" fill=\"#ffb74d\" stroke=\"#8a5600\" stroke-width=\"1.5\"/>\n<circle cx=\"105\" cy=\"98\" r=\"18\" fill=\"#fff176\" stroke=\"#8a6d00\" stroke-width=\"1.5\"/>\n<text x=\"105\" y=\"102\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1f3d4a\">Inner</text>\n<text x=\"105\" y=\"113\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1f3d4a\">core</text>\n<line x1=\"178\" y1=\"42\" x2=\"198\" y2=\"42\" stroke=\"#4e342e\" stroke-width=\"1.5\"/>\n<text x=\"202\" y=\"46\" font-size=\"11\" fill=\"#4e342e\">Crust (thin outer layer)</text>\n<text x=\"202\" y=\"86\" font-size=\"11\" fill=\"#7b241c\">Mantle</text>\n<text x=\"202\" y=\"100\" font-size=\"10\" fill=\"#7b241c\">(hot rock, flows slowly)</text>\n<text x=\"202\" y=\"140\" font-size=\"11\" fill=\"#8a5600\">Core</text>\n<text x=\"202\" y=\"154\" font-size=\"10\" fill=\"#8a5600\">(iron and nickel)</text>\n<text x=\"165\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1f3d4a\">Outer core is liquid; inner core is solid.</text>\n</svg>",
         "keyPoints": [
           "Crust: thin, solid outer layer.",
           "Mantle: hot rock that flows slowly, to about 2,900 km.",
           "Core: iron and nickel; outer part liquid, inner part solid.",
-          "The outer core makes the magnetic field."
+          "The outer core makes the magnetic field.",
+          "Crust is thinnest; mantle and core are very thick."
         ]
       }
     }
@@ -541,12 +558,13 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-rocks-introduction": {
         "subtopicId": "geo-rocks-introduction",
-        "note": "Rocks are natural solids made of one or more minerals. They make up the Earth's crust. Rocks are grouped by how they form: igneous (from cooling molten rock), sedimentary (from layers of sediment) and metamorphic (changed by heat and pressure).\n\nRocks are important to man. They give materials for building and roads, minerals and metals, and some hold groundwater, petroleum and natural gas.",
+        "note": "Rocks are natural solids made of one or more minerals. They make up the Earth's crust. Rocks are grouped by how they form: igneous (from cooling molten rock), sedimentary (from layers of sediment) and metamorphic (changed by heat and pressure).\n\nRocks are important to man. They give materials for building and roads, minerals and metals, and some hold groundwater, petroleum and natural gas.\n\nRocks do not stay in one type. Heat, pressure, melting, cooling and erosion change them from one class to another over long periods. This slow cycle is called the rock cycle. For example, granite may be worn to sand, laid down as sandstone, and later pressed into quartzite.\n\n<svg viewBox=\"0 0 330 180\" width=\"330\" height=\"180\" role=\"img\" aria-label=\"Rock cycle\">\n<rect width=\"330\" height=\"180\" fill=\"#f7fbfd\"/>\n<rect x=\"15\" y=\"65\" width=\"95\" height=\"42\" rx=\"8\" fill=\"#ffccbc\" stroke=\"#bf360c\"/>\n<text x=\"62\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#7f2a0a\">Igneous</text>\n<text x=\"62\" y=\"98\" text-anchor=\"middle\" font-size=\"9\" fill=\"#7f2a0a\">cooling magma</text>\n<rect x=\"205\" y=\"15\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#d7ccc8\" stroke=\"#5d4037\"/>\n<text x=\"260\" y=\"33\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#3e2723\">Sedimentary</text>\n<text x=\"260\" y=\"48\" text-anchor=\"middle\" font-size=\"9\" fill=\"#3e2723\">layers pressed</text>\n<rect x=\"205\" y=\"115\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#b3e5fc\" stroke=\"#01579b\"/>\n<text x=\"260\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#01579b\">Metamorphic</text>\n<text x=\"260\" y=\"148\" text-anchor=\"middle\" font-size=\"9\" fill=\"#01579b\">heat and pressure</text>\n<path d=\"M 85 62 Q 150 25 205 33\" fill=\"none\" stroke=\"#546e7a\" stroke-width=\"2\"/>\n<polygon points=\"205,33 195,28 198,39\" fill=\"#546e7a\"/>\n<text x=\"105\" y=\"40\" font-size=\"9\" fill=\"#37474f\">erosion and deposition</text>\n<path d=\"M 90 106 Q 150 140 205 137\" fill=\"none\" stroke=\"#546e7a\" stroke-width=\"2\"/>\n<polygon points=\"205,137 195,132 197,143\" fill=\"#546e7a\"/>\n<text x=\"105\" y=\"142\" font-size=\"9\" fill=\"#37474f\">heat and pressure</text>\n<line x1=\"260\" y1=\"110\" x2=\"260\" y2=\"64\" stroke=\"#546e7a\" stroke-width=\"2\"/>\n<polygon points=\"260,64 255,74 265,74\" fill=\"#546e7a\"/>\n<text x=\"266\" y=\"92\" font-size=\"9\" fill=\"#37474f\">heat</text>\n<path d=\"M 110 82 L 200 92\" fill=\"none\" stroke=\"#546e7a\" stroke-width=\"2\"/>\n<polygon points=\"200,92 190,86 189,97\" fill=\"#546e7a\"/>\n<text x=\"125\" y=\"76\" font-size=\"9\" fill=\"#37474f\">melting</text>\n</svg>",
         "keyPoints": [
           "Rocks are made of minerals.",
           "Rocks make up the Earth's crust.",
           "Three types: igneous, sedimentary, metamorphic.",
-          "Rocks give building materials, minerals and fuels."
+          "Rocks give building materials, minerals and fuels.",
+          "The rock cycle changes one rock type into another."
         ]
       },
       "geo-rocks-igneous-rocks": {
@@ -573,12 +591,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-rocks-metamorphic-rocks": {
         "subtopicId": "geo-rocks-metamorphic-rocks",
-        "note": "Metamorphic rocks form when existing igneous, sedimentary or older metamorphic rocks are changed by heat, pressure or active fluids without melting fully. The process is called metamorphism.\n\nEXAMPLES:\n- Limestone changes to marble.\n- Shale changes to slate.\n- Granite can change to gneiss.\n\nSome metamorphic rocks show bands of different minerals called foliation. Others, like marble, have an even crystalline texture. They occur in Nigeria's basement complex and are used for building, flooring and decoration.",
+        "note": "Metamorphic rocks form when existing igneous, sedimentary or older metamorphic rocks are changed by heat, pressure or active fluids without melting fully. The process is called metamorphism.\n\nEXAMPLES:\n- Limestone changes to marble.\n- Shale changes to slate.\n- Granite can change to gneiss.\n\nSome metamorphic rocks show bands of different minerals called foliation. Others, like marble, have an even crystalline texture. They occur in Nigeria's basement complex and are used for building, flooring and decoration.\n\nMarble is polished for floors, slabs and tiles, while slate is used for roofing. Metamorphic rocks also host useful minerals. Foliation gives them thin layers, which makes slate split into flat sheets and may make the rock weaker along those layers.",
         "keyPoints": [
           "Form from heat, pressure and fluids.",
           "Limestone becomes marble; shale becomes slate.",
           "Banding is called foliation.",
-          "Used for building and decoration."
+          "Used for building and decoration.",
+          "Slate splits into flat sheets for roofing."
         ]
       },
       "geo-rocks-economic-importance-rocks": {
@@ -651,22 +670,24 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-lowlands-meaning-types-lowlands": {
         "subtopicId": "geo-lowlands-meaning-types-lowlands",
-        "note": "Lowlands are areas of land with relatively low elevation compared with the highlands around them. They are often flat or gently rolling and may lie near coasts, river valleys, basins or the foot of mountains.\n\nTYPES:\n- Coastal lowlands: along sea and ocean margins, with beaches, lagoons, swamps and tidal flats. Nigeria's coastal plain runs along the Gulf of Guinea.\n- Riverine (alluvial) lowlands: along rivers, built from sediments carried by water. The Niger and Benue floodplains are examples.\n- Structural lowlands: in sunken parts of the Earth's crust, sometimes made by faulting.\n- Glacial lowlands: formed or changed by glaciers and their deposits.\n\nLowlands attract settlement, farming and transport, but poorly drained lowlands can flood.",
+        "note": "Lowlands are areas of land with relatively low elevation compared with the highlands around them. They are often flat or gently rolling and may lie near coasts, river valleys, basins or the foot of mountains.\n\nTYPES:\n- Coastal lowlands: along sea and ocean margins, with beaches, lagoons, swamps and tidal flats. Nigeria's coastal plain runs along the Gulf of Guinea.\n- Riverine (alluvial) lowlands: along rivers, built from sediments carried by water. The Niger and Benue floodplains are examples.\n- Structural lowlands: in sunken parts of the Earth's crust, sometimes made by faulting.\n- Glacial lowlands: formed or changed by glaciers and their deposits.\n\nLowlands attract settlement, farming and transport, but poorly drained lowlands can flood.\n\nLowlands are shown on maps by few contour lines, by large spaces between them, and by blue for rivers, lakes and swamps. Lowlands contain most of the world's farmland, large cities and busy transport routes because the ground is easy to build on and farm.",
         "keyPoints": [
           "Low, fairly flat land.",
           "Coastal, riverine, structural and glacial types.",
           "Alluvial lowlands have fertile deposits.",
-          "Poor drainage can cause floods."
+          "Poor drainage can cause floods.",
+          "Lowlands have few contour lines and hold most farmland and cities."
         ]
       },
       "geo-lowlands-areas-lowlands-nigeria": {
         "subtopicId": "geo-lowlands-areas-lowlands-nigeria",
-        "note": "NIGERIA'S LOWLANDS:\n- Coastal lowlands: along the south, from Badagry through the Niger Delta to the Cross River area. They include beaches, lagoons, mangrove swamps and freshwater wetlands.\n- Niger Delta: a major lowland built by sediments of the Niger River. It is important for fishing, petroleum and water transport.\n- Niger and Benue valleys: broad floodplains with fresh alluvial deposits that support farming. Seasonal floods can affect homes and crops.\n- Sokoto Plain in the north-west and parts of the Chad Basin in the north-east.\n\nRelief, soils and water supply affect the farming and settlement in each area.",
+        "note": "NIGERIA'S LOWLANDS:\n- Coastal lowlands: along the south, from Badagry through the Niger Delta to the Cross River area. They include beaches, lagoons, mangrove swamps and freshwater wetlands.\n- Niger Delta: a major lowland built by sediments of the Niger River. It is important for fishing, petroleum and water transport.\n- Niger and Benue valleys: broad floodplains with fresh alluvial deposits that support farming. Seasonal floods can affect homes and crops.\n- Sokoto Plain in the north-west and parts of the Chad Basin in the north-east.\n\nRelief, soils and water supply affect the farming and settlement in each area.\n\nEach lowland has its own value and problems. The coast gives ports, fish and oil but suffers erosion and oil spills. The Niger and Benue valleys give fertile fields but flood. The Sokoto Plain is dry and supports irrigation and grain farming. Careful use protects them all.",
         "keyPoints": [
           "Coastal lowlands run along the south.",
           "Niger Delta is a major sediment lowland.",
           "Niger and Benue valleys have floodplains.",
-          "Sokoto Plain and Chad Basin are northern lowlands."
+          "Sokoto Plain and Chad Basin are northern lowlands.",
+          "The coast gives ports and oil, but suffers erosion and spills."
         ]
       }
     }
@@ -684,32 +705,35 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-environment-meaning-environment": {
         "subtopicId": "geo-environment-meaning-environment",
-        "note": "The environment is the total set of surrounding conditions and influences in which people, plants and animals live. It includes natural features such as air, water, soil, climate, rocks and vegetation, and human-made features such as buildings, roads, factories and farms.\n\nThe environment provides what living things need: food, water, fuel and raw materials. At the same time, human activities change the environment. Clearing land for farming changes the vegetation cover, and industry can release waste into air or water.\n\nThe study of the environment looks at both the surroundings and the relationships between living things and the conditions around them.",
+        "note": "The environment is the total set of surrounding conditions and influences in which people, plants and animals live. It includes natural features such as air, water, soil, climate, rocks and vegetation, and human-made features such as buildings, roads, factories and farms.\n\nThe environment provides what living things need: food, water, fuel and raw materials. At the same time, human activities change the environment. Clearing land for farming changes the vegetation cover, and industry can release waste into air or water.\n\nThe study of the environment looks at both the surroundings and the relationships between living things and the conditions around them.\n\nIn geography the environment is studied in parts: physical (relief, climate, soil, water and vegetation), biological (living things) and human (people, culture and built work). People depend on the physical parts for resources, and the physical parts are changed by them. This two-way link is central to the subject.",
         "keyPoints": [
           "The environment is all the conditions around us.",
           "It has natural and human-made parts.",
           "It provides food, water, fuel and raw materials.",
-          "Human activities change it."
+          "Human activities change it.",
+          "The environment has physical, biological and human parts."
         ]
       },
       "geo-environment-types-environment": {
         "subtopicId": "geo-environment-types-environment",
-        "note": "The environment is of two main types: natural and human-made.\n\n- Natural environment: features and processes that happen without people building them. Examples are rivers, mountains, forests, oceans, rainfall and natural grasslands.\n- Human-made environment: structures and spaces people build or greatly change. Examples are houses, roads, bridges, dams, farms, factories, schools and towns.\n\nA rural village may have much natural land around its farms and houses. A large city like Lagos has a heavily changed environment, though natural features such as lagoons and wetlands still matter.",
+        "note": "The environment is of two main types: natural and human-made.\n\n- Natural environment: features and processes that happen without people building them. Examples are rivers, mountains, forests, oceans, rainfall and natural grasslands.\n- Human-made environment: structures and spaces people build or greatly change. Examples are houses, roads, bridges, dams, farms, factories, schools and towns.\n\nA rural village may have much natural land around its farms and houses. A large city like Lagos has a heavily changed environment, though natural features such as lagoons and wetlands still matter.\n\nThe types overlap. A farm is a human-made feature on natural soil, and a city park is a natural patch inside a built area. When people cut forests, drain wetlands or build dams, the natural environment turns into a human-made one, often with side effects such as floods or loss of wildlife.",
         "keyPoints": [
           "Natural environment is not built by people.",
           "Human-made environment is built or changed by people.",
           "Rural areas have more natural land.",
-          "Cities have a heavily changed environment."
+          "Cities have a heavily changed environment.",
+          "Building and farming can change the natural environment."
         ]
       },
       "geo-environment-components-environment": {
         "subtopicId": "geo-environment-components-environment",
-        "note": "The environment has living and non-living parts.\n\n- Biotic components: living organisms, such as plants, animals, fungi and micro-organisms. They interact by feeding, reproducing, competing and decaying.\n- Abiotic components: non-living things and conditions, such as sunlight, air, water, soil, rocks, temperature and minerals.\n\nThe parts depend on one another. Plants need sunlight, water, carbon dioxide and minerals. Animals need food, water and suitable air.\n\nIn a freshwater pond, plants, fish, insects and micro-organisms depend on water, oxygen, sunlight and nutrients. A change in water quality can affect the whole community.",
+        "note": "The environment has living and non-living parts.\n\n- Biotic components: living organisms, such as plants, animals, fungi and micro-organisms. They interact by feeding, reproducing, competing and decaying.\n- Abiotic components: non-living things and conditions, such as sunlight, air, water, soil, rocks, temperature and minerals.\n\nThe parts depend on one another. Plants need sunlight, water, carbon dioxide and minerals. Animals need food, water and suitable air.\n\nIn a freshwater pond, plants, fish, insects and micro-organisms depend on water, oxygen, sunlight and nutrients. A change in water quality can affect the whole community.\n\nEcologists group the parts into factors: climatic (sunlight, rain, wind, temperature), edaphic (soil), topographic (relief and slope), biotic (living things) and human (farming, building and pollution). Each factor limits or helps the others, so the health of a community depends on the balance among them.",
         "keyPoints": [
           "Biotic parts are living things.",
           "Abiotic parts are non-living things and conditions.",
           "Plants and animals depend on both.",
-          "A change in one part affects the whole community."
+          "A change in one part affects the whole community.",
+          "Climatic, soil, relief, biotic and human factors all act together."
         ]
       },
       "geo-environment-domains-environment": {
@@ -759,12 +783,13 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-weather-meaning-weather": {
         "subtopicId": "geo-weather-meaning-weather",
-        "note": "Weather is the condition of the atmosphere at a particular place and time. It is described with measurable elements such as temperature, rainfall, humidity, wind, air pressure, cloud cover and sunshine.\n\nWeather changes over short periods: a morning may be sunny, and the afternoon may bring rain. It is recorded with instruments such as the thermometer, rain gauge and barometer, and it is reported in forecasts for hours or days ahead.",
+        "note": "Weather is the condition of the atmosphere at a particular place and time. It is described with measurable elements such as temperature, rainfall, humidity, wind, air pressure, cloud cover and sunshine.\n\nWeather changes over short periods: a morning may be sunny, and the afternoon may bring rain. It is recorded with instruments such as the thermometer, rain gauge and barometer, and it is reported in forecasts for hours or days ahead.\n\nThe main elements are temperature, air pressure, wind, humidity, cloud and rainfall. Each is measured in a special way, such as degrees Celsius for temperature and millimetres for rain. Weather stations and satellites collect the readings that forecasters use for maps and warnings.",
         "keyPoints": [
           "Condition of the atmosphere at a place and time.",
           "Measured with instruments.",
           "Changes from hour to hour.",
-          "For example, a hot morning and rainy afternoon."
+          "For example, a hot morning and rainy afternoon.",
+          "Weather elements are measured in special units."
         ]
       },
       "geo-weather-weather-elements": {
@@ -825,22 +850,24 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-climate1-meaning-climate": {
         "subtopicId": "geo-climate1-meaning-climate",
-        "note": "Climate is the long-term pattern of weather conditions in a place, using records of about 30 years or more.\n\nIt includes the average conditions and the normal range of variation in temperature, rainfall, humidity, wind and pressure. It also covers seasonal patterns and how often extreme conditions happen.\n\nFor example, much of southern Nigeria has a tropical climate with a long wet season and a short dry season. Northern Nigeria has less rainfall and a longer dry season. Climate affects vegetation, farming, settlement, water supply and economic activities.",
+        "note": "Climate is the long-term pattern of weather conditions in a place, using records of about 30 years or more.\n\nIt includes the average conditions and the normal range of variation in temperature, rainfall, humidity, wind and pressure. It also covers seasonal patterns and how often extreme conditions happen.\n\nFor example, much of southern Nigeria has a tropical climate with a long wet season and a short dry season. Northern Nigeria has less rainfall and a longer dry season. Climate affects vegetation, farming, settlement, water supply and economic activities.\n\nClimate is described with data such as mean annual temperature, total rainfall and the pattern of wet and dry months. Weather stations keep daily records for many years. From these records, climatologists can see normal conditions, trends and changes in the climate of a place.",
         "keyPoints": [
           "Pattern of weather over about 30 years or more.",
           "Includes averages, ranges and seasons.",
           "South Nigeria: long wet season; north: longer dry season.",
-          "Affects vegetation, farming and settlement."
+          "Affects vegetation, farming and settlement.",
+          "Long weather records show the climate of a place."
         ]
       },
       "geo-climate1-differences-weather-climate": {
         "subtopicId": "geo-climate1-differences-weather-climate",
-        "note": "Weather is the state of the atmosphere at a place and time. Climate is the long-term pattern of the atmosphere in a region.\n\n- Weather changes over short periods; a sunny morning may end in a thunderstorm.\n- Climate changes slowly and is found from long records of temperature, rainfall and other elements.\n- Weather forecasts cover hours or days. Climate information covers long-term averages, seasons and likelihoods.\n\nExample: a heavy rainstorm in Kano on one afternoon is a weather event. A long dry season and a shorter rainy season in northern Nigeria are parts of the climate.",
+        "note": "Weather is the state of the atmosphere at a place and time. Climate is the long-term pattern of the atmosphere in a region.\n\n- Weather changes over short periods; a sunny morning may end in a thunderstorm.\n- Climate changes slowly and is found from long records of temperature, rainfall and other elements.\n- Weather forecasts cover hours or days. Climate information covers long-term averages, seasons and likelihoods.\n\nExample: a heavy rainstorm in Kano on one afternoon is a weather event. A long dry season and a shorter rainy season in northern Nigeria are parts of the climate.\n\nIn short: climate is what a place usually gets; weather is what it gets on a day. We choose clothes for the weather and choose crops for the climate. Climate also decides how buildings are designed, especially for heat, rain and wind.",
         "keyPoints": [
           "Weather is short term; climate is long term.",
           "Weather changes in hours; climate changes slowly.",
           "Forecasts are for days; climate is for years.",
-          "One storm is weather, not climate."
+          "One storm is weather, not climate.",
+          "Crops and buildings are suited to the climate."
         ]
       },
       "geo-climate1-elements-climate": {
@@ -856,12 +883,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-climate1-attributes-climate": {
         "subtopicId": "geo-climate1-attributes-climate",
-        "note": "Climate attributes describe the usual pattern of weather in a region over many years.\n\nThey include mean annual temperature, annual temperature range, total annual rainfall, rainfall distribution, the length of wet and dry seasons, humidity and prevailing winds.\n\n- Mean annual temperature: add the twelve monthly means and divide by twelve.\n- Annual temperature range: the warmest monthly mean minus the coolest monthly mean.\n- Rainfall distribution: how rain is spread through the year.\n\nSome places have rain in most months; others have one short rainy season. Southern Nigeria generally gets more rain than the far north.",
+        "note": "Climate attributes describe the usual pattern of weather in a region over many years.\n\nThey include mean annual temperature, annual temperature range, total annual rainfall, rainfall distribution, the length of wet and dry seasons, humidity and prevailing winds.\n\n- Mean annual temperature: add the twelve monthly means and divide by twelve.\n- Annual temperature range: the warmest monthly mean minus the coolest monthly mean.\n- Rainfall distribution: how rain is spread through the year.\n\nSome places have rain in most months; others have one short rainy season. Southern Nigeria generally gets more rain than the far north.\n\nOther attributes include humidity (the amount of water vapour in the air), cloud cover, sunshine hours, wind speed and direction, and the timing of the wet season. Comparing these values helps geographers group places into climate types and explain why farming and settlement differ from one region to another.",
         "keyPoints": [
           "Mean annual temperature averages the monthly means.",
           "Annual range = warmest minus coolest month.",
           "Rainfall distribution shows how rain spreads through the year.",
-          "South Nigeria gets more rain than the far north."
+          "South Nigeria gets more rain than the far north.",
+          "Humidity, wind, cloud and sunshine are also climate attributes."
         ]
       },
       "geo-climate1-factors-affecting-climate": {
@@ -955,12 +983,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-nigloc-local-government-areas": {
         "subtopicId": "geo-nigloc-local-government-areas",
-        "note": "Local government is the third tier of government in Nigeria, below the federal and state governments.\n\nNigeria has 774 local government areas and area councils: 768 LGAs in the 36 states and 6 area councils in the FCT. The FCT area councils are Abuja Municipal, Abaji, Bwari, Gwagwalada, Kuje and Kwali.\n\nLocal governments handle local services: markets, local roads, sanitation, registration of births and deaths, and support for primary health care. Each has a headquarters as its administrative centre.",
+        "note": "Local government is the third tier of government in Nigeria, below the federal and state governments.\n\nNigeria has 774 local government areas and area councils: 768 LGAs in the 36 states and 6 area councils in the FCT. The FCT area councils are Abuja Municipal, Abaji, Bwari, Gwagwalada, Kuje and Kwali.\n\nLocal governments handle local services: markets, local roads, sanitation, registration of births and deaths, and support for primary health care. Each has a headquarters as its administrative centre.\n\nLGAs vary in size and population, from rural councils with wide farmland to city councils with dense streets. Each council prepares an annual budget and yearly plans for roads, water, waste, health and markets. Local needs are best met when the council listens to the people of each ward.",
         "keyPoints": [
           "Third tier of government.",
           "768 LGAs in the 36 states.",
           "6 area councils in the FCT: Abuja Municipal, Abaji, Bwari, Gwagwalada, Kuje, Kwali.",
-          "Handle local roads, markets, sanitation and birth and death records."
+          "Handle local roads, markets, sanitation and birth and death records.",
+          "LGAs range from rural councils to crowded city councils."
         ]
       }
     }
@@ -1090,32 +1119,35 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-nigpop-areas-high-population": {
         "subtopicId": "geo-nigpop-areas-high-population",
-        "note": "Areas of high population density have many people living in a small area. In Nigeria they include Lagos and parts of the South-West, the Kano area, parts of the South-East, and big cities such as Port Harcourt and Ibadan.\n\nHigh density comes with jobs, trade, industry, transport, schools and old established towns. Fertile land and reliable water can also support dense farming populations.\n\nGOOD: a large labour force and a big market.\nPROBLEMS: traffic jams, overcrowding, high rents, waste problems and crowded public facilities when services do not grow with the people.",
+        "note": "Areas of high population density have many people living in a small area. In Nigeria they include Lagos and parts of the South-West, the Kano area, parts of the South-East, and big cities such as Port Harcourt and Ibadan.\n\nHigh density comes with jobs, trade, industry, transport, schools and old established towns. Fertile land and reliable water can also support dense farming populations.\n\nGOOD: a large labour force and a big market.\nPROBLEMS: traffic jams, overcrowding, high rents, waste problems and crowded public facilities when services do not grow with the people.\n\nPopulation density is found by dividing the number of people by the area in square kilometres. Lagos State has one of the highest densities in Africa. High density can be useful for business and services, but it needs good planning for water, transport, housing and waste.",
         "keyPoints": [
           "Lagos, Kano, Ibadan, Port Harcourt and the South-East are dense.",
           "Jobs, trade and services attract people.",
           "Gives a large labour force and market.",
-          "Causes jams, overcrowding and waste problems."
+          "Causes jams, overcrowding and waste problems.",
+          "Density = people divided by area in square kilometres."
         ]
       },
       "geo-nigpop-areas-moderate-population": {
         "subtopicId": "geo-nigpop-areas-moderate-population",
-        "note": "Areas of moderate population density have fewer people per square kilometre than crowded areas, but more than empty regions. In Nigeria they occur in parts of the Middle Belt and in rural districts around medium-sized towns. Parts of Benue, Kogi, Kwara, Nasarawa and Plateau states have a mix of farming villages and growing towns, though density differs within each state.\n\nModerate density may come from farming opportunities, available land, developing roads and few large industries. These areas have room to grow, but some places lack good roads, health care and schools. Use local data rather than assuming a whole state has the same pattern.",
+        "note": "Areas of moderate population density have fewer people per square kilometre than crowded areas, but more than empty regions. In Nigeria they occur in parts of the Middle Belt and in rural districts around medium-sized towns. Parts of Benue, Kogi, Kwara, Nasarawa and Plateau states have a mix of farming villages and growing towns, though density differs within each state.\n\nModerate density may come from farming opportunities, available land, developing roads and few large industries. These areas have room to grow, but some places lack good roads, health care and schools. Use local data rather than assuming a whole state has the same pattern.\n\nModerate-density areas are often the food basket of the country. They supply yam, cassava, rice, grains and vegetables to the crowded cities. Better roads, irrigation, fertiliser and rural clinics would raise their output and reduce the drift of young people to the cities.",
         "keyPoints": [
           "More people than empty land, fewer than crowded cities.",
           "Middle Belt: Benue, Kogi, Kwara, Nasarawa, Plateau.",
           "Comes from farming, land and growing roads.",
-          "Some places lack roads and services."
+          "Some places lack roads and services.",
+          "Moderate-density areas supply food to crowded cities."
         ]
       },
       "geo-nigpop-areas-low-population": {
         "subtopicId": "geo-nigpop-areas-low-population",
-        "note": "Areas of low population density have few people compared with their land area. In Nigeria they include parts of the dry north-east, areas near the Lake Chad basin, parts of the Niger Delta wetlands and remote highland or forest areas.\n\nLow density may come from little water, seasonal floods, hard terrain, poor roads, few jobs or harsh climate. Such areas may still support grazing, fishing, forestry and farming, with homes widely scattered. Low density does not mean no people or no value: new roads, irrigation or industry can attract new residents.",
+        "note": "Areas of low population density have few people compared with their land area. In Nigeria they include parts of the dry north-east, areas near the Lake Chad basin, parts of the Niger Delta wetlands and remote highland or forest areas.\n\nLow density may come from little water, seasonal floods, hard terrain, poor roads, few jobs or harsh climate. Such areas may still support grazing, fishing, forestry and farming, with homes widely scattered. Low density does not mean no people or no value: new roads, irrigation or industry can attract new residents.\n\nThese areas are often important for grazing, fishing, game reserves and tourism. Governments and agencies can help by sinking boreholes, building roads, providing schools and support for farming and livestock so that more people can settle there peacefully.",
         "keyPoints": [
           "Few people per square kilometre.",
           "Dry north-east, Lake Chad area, Niger Delta wetlands, remote highlands.",
           "Little water, floods, hard terrain and poor roads.",
-          "Low density does not mean no value."
+          "Low density does not mean no value.",
+          "Boreholes, roads and schools can attract people to empty areas."
         ]
       },
       "geo-nigpop-population-quality": {
@@ -1234,12 +1266,13 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-mapbasic-introduction-map-work": {
         "subtopicId": "geo-mapbasic-introduction-map-work",
-        "note": "Map work is the study and reading of maps to understand where features are and how they relate.\n\nA map is a reduced drawing of all or part of the Earth's surface on a flat sheet, using symbols, colours and signs. Maps show natural features such as rivers, hills, forests and valleys, and man-made features such as roads, towns, bridges and farms.\n\nMap work covers finding features, measuring distance, finding direction, working out area and reading relief. It is useful in surveying, town planning, navigation, the military, farming and care of the environment.",
+        "note": "Map work is the study and reading of maps to understand where features are and how they relate.\n\nA map is a reduced drawing of all or part of the Earth's surface on a flat sheet, using symbols, colours and signs. Maps show natural features such as rivers, hills, forests and valleys, and man-made features such as roads, towns, bridges and farms.\n\nMap work covers finding features, measuring distance, finding direction, working out area and reading relief. It is useful in surveying, town planning, navigation, the military, farming and care of the environment.\n\nThe main types of map are topographical maps, which show relief and drainage in detail; atlas maps, which show large regions; sketch maps, drawn from memory; and special-purpose maps such as road, weather and political maps. Each uses its own symbols and scale.",
         "keyPoints": [
           "A map is a reduced flat drawing of the Earth's surface.",
           "Maps use symbols and signs.",
           "Map work covers distance, direction, area and relief.",
-          "Used in planning, surveying and farming."
+          "Used in planning, surveying and farming.",
+          "Types of maps: topographical, atlas, sketch and special."
         ]
       },
       "geo-mapbasic-map-scale": {
@@ -1255,12 +1288,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-mapbasic-conversion-one-scale": {
         "subtopicId": "geo-mapbasic-conversion-one-scale",
-        "note": "Converting a scale means changing it from one form to another without changing the real link between map and ground.\n\nEXAMPLE: Convert 1 cm to 2 km into an RF.\nFirst change km to cm: 2 km = 200,000 cm.\nSo the RF is 1:200,000.\n\nEXAMPLE: Convert 1:100,000 into a statement.\n1 cm on the map = 100,000 cm on the ground = 1 km.\nSo 1 cm represents 1 km.\n\nWhen converting, put both measurements in the same unit before you make the ratio. This avoids mistakes in distance.",
+        "note": "Converting a scale means changing it from one form to another without changing the real link between map and ground.\n\nEXAMPLE: Convert 1 cm to 2 km into an RF.\nFirst change km to cm: 2 km = 200,000 cm.\nSo the RF is 1:200,000.\n\nEXAMPLE: Convert 1:100,000 into a statement.\n1 cm on the map = 100,000 cm on the ground = 1 km.\nSo 1 cm represents 1 km.\n\nWhen converting, put both measurements in the same unit before you make the ratio. This avoids mistakes in distance.\n\nTo convert a statement scale to an RF, change the ground distance to the same unit as the map distance and remove the units: 1 cm to 2 km becomes 1:200,000. To change an RF to a statement scale, give both numbers the same unit, then simplify: 1:50,000 becomes 1 cm to 0.5 km.\n\n<svg viewBox=\"0 0 310 150\" width=\"310\" height=\"150\" role=\"img\" aria-label=\"Converting a statement scale to a ratio\">\n<rect width=\"310\" height=\"150\" fill=\"#f7fbfd\"/>\n<rect x=\"20\" y=\"25\" width=\"100\" height=\"70\" fill=\"#fffde7\" stroke=\"#8d6e63\" stroke-width=\"2\"/>\n<line x1=\"30\" y1=\"80\" x2=\"110\" y2=\"80\" stroke=\"#1f3d4a\" stroke-width=\"2\"/>\n<line x1=\"30\" y1=\"73\" x2=\"30\" y2=\"87\" stroke=\"#1f3d4a\" stroke-width=\"2\"/>\n<line x1=\"110\" y1=\"73\" x2=\"110\" y2=\"87\" stroke=\"#1f3d4a\" stroke-width=\"2\"/>\n<text x=\"70\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f3d4a\">1 cm on map</text>\n<line x1=\"122\" y1=\"60\" x2=\"170\" y2=\"60\" stroke=\"#607d8b\" stroke-width=\"3\"/>\n<polygon points=\"170,60 160,54 160,66\" fill=\"#607d8b\"/>\n<rect x=\"180\" y=\"48\" width=\"115\" height=\"24\" fill=\"#e3f2fd\" stroke=\"#1565c0\"/>\n<text x=\"237\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0d47a1\">2 km on ground</text>\n<text x=\"155\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1f3d4a\">2 km = 200,000 cm, so RF = 1:200,000</text>\n</svg>",
         "keyPoints": [
           "Changing the scale form but not its real value.",
           "2 km = 200,000 cm, so 1 cm to 2 km is 1:200,000.",
           "1:100,000 means 1 cm to 1 km.",
-          "Use the same unit for both sides."
+          "Use the same unit for both sides.",
+          "An RF has no units; change both sides to the same unit."
         ]
       },
       "geo-mapbasic-size-scale": {
@@ -1590,12 +1624,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-gisbasic-distinction-geographic-data": {
         "subtopicId": "geo-gisbasic-distinction-geographic-data",
-        "note": "Geographic data and GIS are related but not the same.\n\n- Geographic data are the facts about places and features on the Earth: coordinates, roads, rivers, population figures, soils and satellite images.\n- GIS is the computer system that collects, stores, manages, analyses and displays those data.\n\nSo geographic data are the raw material, and GIS is the tool that works on them. Example: the positions of hospitals are geographic data. GIS can combine them with roads and population to find communities far from health care.\n\nGeographic data give the facts; GIS gives the system to process and understand them.",
+        "note": "Geographic data and GIS are related but not the same.\n\n- Geographic data are the facts about places and features on the Earth: coordinates, roads, rivers, population figures, soils and satellite images.\n- GIS is the computer system that collects, stores, manages, analyses and displays those data.\n\nSo geographic data are the raw material, and GIS is the tool that works on them. Example: the positions of hospitals are geographic data. GIS can combine them with roads and population to find communities far from health care.\n\nGeographic data give the facts; GIS gives the system to process and understand them.\n\nGeographic data come in two main forms: spatial data, which show where a thing is (points, lines and areas), and attribute data, which tell what it is like (name, population, soil type). GIS joins the two so a map can answer questions such as where, how many and why there.",
         "keyPoints": [
           "Data are facts about places; GIS is the system.",
           "Data are the raw material.",
           "GIS stores, analyses and shows the data.",
-          "Example: hospital locations plus roads and population."
+          "Example: hospital locations plus roads and population.",
+          "Spatial data show where; attribute data show what it is like."
         ]
       },
       "geo-gisbasic-sources-geographic-data": {
@@ -1995,12 +2030,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-envprob-soil-erosion": {
         "subtopicId": "geo-envprob-soil-erosion",
-        "note": "Soil erosion is the removal of fertile topsoil by running water, wind or mass movement. In Nigeria, water erosion is the most common.\n\nTYPES:\n- Sheet erosion: a thin layer is washed off a slope.\n- Rill erosion: small channels are cut.\n- Gully erosion: deep, widening channels destroy farms, roads and homes.\n\nNigeria's Agulu-Nanka gully in Anambra State is one of the largest. The Nanka-Oko-Agulu area is the worst hit in the south-east. Loose rock, heavy rain, fast town growth, farm expansion, tree cutting, sand digging and poor drainage make it worse.\n\nEFFECTS: lower farm yield, silted dams, worse flooding, loss of land.\nCONTROL: plant trees, terrace slopes, contour ploughing, good drainage.",
+        "note": "Soil erosion is the removal of fertile topsoil by running water, wind or mass movement. In Nigeria, water erosion is the most common.\n\nTYPES:\n- Sheet erosion: a thin layer is washed off a slope.\n- Rill erosion: small channels are cut.\n- Gully erosion: deep, widening channels destroy farms, roads and homes.\n\nNigeria's Agulu-Nanka gully in Anambra State is one of the largest. The Nanka-Oko-Agulu area is the worst hit in the south-east. Loose rock, heavy rain, fast town growth, farm expansion, tree cutting, sand digging and poor drainage make it worse.\n\nEFFECTS: lower farm yield, silted dams, worse flooding, loss of land.\nCONTROL: plant trees, terrace slopes, contour ploughing, good drainage.\n\nPrevention is cheaper than repair. Farmers can use cover crops, grass strips along slopes, mulching, planting of legume trees, and avoidance of steep slopes for crops. In towns, building on steep slopes and digging sand from stream beds should be stopped, and storm water should be carried safely to drains.",
         "keyPoints": [
           "Topsoil removed by water, wind or mass movement.",
           "Sheet, rill and gully erosion.",
           "Agulu-Nanka gully in Anambra.",
-          "Trees, terracing and contour farming reduce it."
+          "Trees, terracing and contour farming reduce it.",
+          "Prevention is cheaper than repairing eroded land."
         ]
       },
       "geo-envprob-desert-encroachment": {
@@ -3024,12 +3060,13 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-settlements-classification-settlement-according2": {
         "subtopicId": "geo-settlements-classification-settlement-according2",
-        "note": "Settlement pattern is how buildings are arranged.\n\n- Nucleated (clustered): buildings crowd round a centre like a crossroads, church, mosque or market. Forms for defence, trade, joint farming and flood safety.\n- Dispersed (scattered): separate homes and farms spread over fields or tracks. Common in thinly peopled or harsh lands like the Sahel, the Australian outback and mountains.\n- Linear: buildings along a river, road, railway or canal.\n\nOther shapes: star (roads from a junction), T and Y shapes at junctions, and cruciform at crossroads.",
+        "note": "Settlement pattern is how buildings are arranged.\n\n- Nucleated (clustered): buildings crowd round a centre like a crossroads, church, mosque or market. Forms for defence, trade, joint farming and flood safety.\n- Dispersed (scattered): separate homes and farms spread over fields or tracks. Common in thinly peopled or harsh lands like the Sahel, the Australian outback and mountains.\n- Linear: buildings along a river, road, railway or canal.\n\nOther shapes: star (roads from a junction), T and Y shapes at junctions, and cruciform at crossroads.\n\nThe pattern chosen depends on site, safety and resources. Nucleated villages in Nigeria often grow from a market or a chief's compound, while rural roads create linear villages. Dispersed homes appear where land for farming is needed around each family. Planning should provide roads and services to each pattern.\n\n<svg viewBox=\"0 0 330 150\" width=\"330\" height=\"150\" role=\"img\" aria-label=\"Settlement patterns: nucleated, dispersed and linear\">\n<rect width=\"330\" height=\"150\" fill=\"#f7fbfd\"/>\n<text x=\"55\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1f3d4a\">Nucleated</text>\n<circle cx=\"35\" cy=\"55\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"55\" cy=\"48\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"70\" cy=\"62\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"48\" cy=\"72\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"62\" cy=\"82\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"38\" cy=\"84\" r=\"5\" fill=\"#5d4037\"/>\n<text x=\"165\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1f3d4a\">Dispersed</text>\n<circle cx=\"130\" cy=\"40\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"160\" cy=\"55\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"190\" cy=\"42\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"145\" cy=\"85\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"200\" cy=\"88\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"170\" cy=\"76\" r=\"5\" fill=\"#5d4037\"/>\n<text x=\"280\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1f3d4a\">Linear</text>\n<line x1=\"230\" y1=\"62\" x2=\"320\" y2=\"62\" stroke=\"#8d6e63\" stroke-width=\"4\"/>\n<circle cx=\"240\" cy=\"50\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"262\" cy=\"50\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"285\" cy=\"50\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"305\" cy=\"50\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"250\" cy=\"74\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"275\" cy=\"74\" r=\"5\" fill=\"#5d4037\"/><circle cx=\"298\" cy=\"74\" r=\"5\" fill=\"#5d4037\"/>\n<text x=\"55\" y=\"118\" text-anchor=\"middle\" font-size=\"9\" fill=\"#455a64\">clustered round centre</text>\n<text x=\"165\" y=\"118\" text-anchor=\"middle\" font-size=\"9\" fill=\"#455a64\">homes spread out</text>\n<text x=\"280\" y=\"118\" text-anchor=\"middle\" font-size=\"9\" fill=\"#455a64\">along road or river</text>\n</svg>",
         "keyPoints": [
           "Nucleated: buildings clustered round a centre.",
           "Dispersed: scattered homes and farms.",
           "Linear: along roads, rivers or rails.",
-          "Star, T, Y and cross shapes at junctions."
+          "Star, T, Y and cross shapes at junctions.",
+          "Site, safety and resources shape the pattern."
         ]
       },
       "geo-settlements-classification-settlement-according3": {
@@ -3113,12 +3150,13 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-reclaim-meaning-land-reclamation": {
         "subtopicId": "geo-reclaim-meaning-land-reclamation",
-        "note": "Land reclamation is making new usable land from places unfit for building, such as swamps, wetlands, lagoons, shallow coastal water and mined-out or damaged land. It improves soil, plants and water so the land can be used for homes, roads, ports, airports, industry or farming.\n\nIn the Niger Delta it is needed because good land is scarce in a low, wet area of soft clay called chikoko.\n\nThe word also means restoring damaged land, e.g. old mining land, to a useful state. So reclamation gives cities new land and repairs degraded land.",
+        "note": "Land reclamation is making new usable land from places unfit for building, such as swamps, wetlands, lagoons, shallow coastal water and mined-out or damaged land. It improves soil, plants and water so the land can be used for homes, roads, ports, airports, industry or farming.\n\nIn the Niger Delta it is needed because good land is scarce in a low, wet area of soft clay called chikoko.\n\nThe word also means restoring damaged land, e.g. old mining land, to a useful state. So reclamation gives cities new land and repairs degraded land.\n\nCommon methods are filling with sand or laterite, building of dykes and sea walls, and draining of wetlands. Abuja's Central Area and Lagos waterfronts are built on reclaimed or filled land. Reclamation is expensive and can damage wetlands, so the environment must be studied before it is done.",
         "keyPoints": [
           "Making usable land from swamps, water or damaged land.",
           "Used for homes, roads, ports, industry or farms.",
           "The Niger Delta needs it; land is scarce and soft.",
-          "It also means restoring mined or polluted land."
+          "It also means restoring mined or polluted land.",
+          "Methods: filling with sand, dykes and drainage."
         ]
       },
       "geo-reclaim-reasons-land-reclamation": {
@@ -3169,12 +3207,13 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-gisdata-introduction": {
         "subtopicId": "geo-gisdata-introduction",
-        "note": "GIS data are the facts and measurements that a GIS stores and uses: where things are and what they are like.\n\nData may come from the field or from other sources. A single project often joins several sources, such as satellite images, GPS ground points and boundary maps. Good, current data are needed for good results.",
+        "note": "GIS data are the facts and measurements that a GIS stores and uses: where things are and what they are like.\n\nData may come from the field or from other sources. A single project often joins several sources, such as satellite images, GPS ground points and boundary maps. Good, current data are needed for good results.\n\nGIS data are kept in layers, such as roads, rivers, settlements and land use. Layers can be drawn together and compared. Data have two main qualities: spatial location and descriptive facts. Old or wrong data give wrong answers, so data must be checked, updated and kept safe.",
         "keyPoints": [
           "GIS data show where things are and what they are like.",
           "Come from field work and other sources.",
           "Often several sources are joined.",
-          "Good, current data give good results."
+          "Good, current data give good results.",
+          "GIS data are stored in layers that can be compared."
         ]
       },
       "geo-gisdata-sources-gis-data": {
@@ -4350,7 +4389,7 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-bush-types-crops-grown": {
         "subtopicId": "geo-bush-types-crops-grown",
-        "note": "Crops grown in bush fallowing:\n\n- Root crops: yam, cassava, cocoyam.\n- Cereals: maize, rice (in some areas), guinea corn.\n- Vegetables: okra, pepper, tomatoes, leafy greens, egusi (melon).\n- Plantain and banana.\n- Groundnut and beans, often mixed with maize or yam.\n- Oil palm and raffia palms are left to grow as useful trees.\n- The crops are mixed on the same plot, which spreads the farmer's risk and checks erosion.",
+        "note": "Crops grown in bush fallowing:\n\n- Root crops: yam, cassava, cocoyam.\n- Cereals: maize, rice (in some areas), guinea corn.\n- Vegetables: okra, pepper, tomatoes, leafy greens, egusi (melon).\n- Plantain and banana.\n- Groundnut and beans, often mixed with maize or yam.\n- Oil palm and raffia palms are left to grow as useful trees.\n- The crops are mixed on the same plot, which spreads the farmer's risk and checks erosion.\n\nFarmers in West Africa often grow two or three crops together, such as yam with maize and vegetables. The plot is used for a few years until yield falls, then left to rest. The fallow period lets the soil regain fertility and checks weeds and pests.",
         "keyPoints": [
           "Root crops: yam, cassava, cocoyam.",
           "Maize, rice and guinea corn.",
@@ -4646,7 +4685,7 @@ ET.DATA.register("notes:jamb:geography", {
     "subtopics": {
       "geo-hep-meaning-h-e": {
         "subtopicId": "geo-hep-meaning-h-e",
-        "note": "Hydro-electric power (H.E.P.) is electricity generated by using the force of flowing or falling water to turn turbines, which drive generators.\n\nPARTS OF A H.E.P. PLANT:\n- Dam: holds back water and raises its level.\n- Reservoir: stores the water.\n- Penstock: carries water under pressure to the turbines.\n- Control gates: open and close the flow.\n- Turbines: change the energy of falling water into motion.\n- Powerhouse: holds the generators and transformers.\n\nThe dam creates the head (height) needed for generation. H.E.P. is a renewable energy source because it depends on the water cycle, which is renewed by rainfall.\n\nIn Africa, hydropower gives about 17% of total electricity, and this may pass 23% by 2040. It gives over 80% of the electricity in the DRC, Ethiopia, Malawi, Mozambique, Uganda and Zambia. The technology has been used in Africa since the early 20th century.",
+        "note": "Hydro-electric power (H.E.P.) is electricity generated by using the force of flowing or falling water to turn turbines, which drive generators.\n\nPARTS OF A H.E.P. PLANT:\n- Dam: holds back water and raises its level.\n- Reservoir: stores the water.\n- Penstock: carries water under pressure to the turbines.\n- Control gates: open and close the flow.\n- Turbines: change the energy of falling water into motion.\n- Powerhouse: holds the generators and transformers.\n\nThe dam creates the head (height) needed for generation. H.E.P. is a renewable energy source because it depends on the water cycle, which is renewed by rainfall.\n\nIn Africa, hydropower gives about 17% of total electricity, and this may pass 23% by 2040. It gives over 80% of the electricity in the DRC, Ethiopia, Malawi, Mozambique, Uganda and Zambia. The technology has been used in Africa since the early 20th century.\n\n<svg viewBox=\"0 0 330 175\" width=\"330\" height=\"175\" role=\"img\" aria-label=\"Hydro-electric power station\">\n<rect width=\"330\" height=\"175\" fill=\"#f7fbfd\"/>\n<path d=\"M 15 45 L 70 45 L 70 135 L 15 135 Z\" fill=\"#90caf9\" stroke=\"#1565c0\"/>\n<text x=\"42\" y=\"95\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0d47a1\">Reservoir</text>\n<rect x=\"70\" y=\"45\" width=\"15\" height=\"90\" fill=\"#78909c\" stroke=\"#37474f\"/>\n<text x=\"78\" y=\"32\" text-anchor=\"middle\" font-size=\"10\" fill=\"#37474f\">Dam</text>\n<line x1=\"85\" y1=\"80\" x2=\"190\" y2=\"130\" stroke=\"#1565c0\" stroke-width=\"6\"/>\n<text x=\"120\" y=\"95\" font-size=\"10\" fill=\"#0d47a1\">Penstock</text>\n<rect x=\"190\" y=\"112\" width=\"80\" height=\"40\" fill=\"#eceff1\" stroke=\"#37474f\"/>\n<circle cx=\"208\" cy=\"132\" r=\"11\" fill=\"#ffb74d\" stroke=\"#8a5600\"/>\n<text x=\"208\" y=\"136\" text-anchor=\"middle\" font-size=\"8\" fill=\"#4e342e\">T</text>\n<circle cx=\"248\" cy=\"132\" r=\"12\" fill=\"#a5d6a7\" stroke=\"#1b5e20\"/>\n<text x=\"248\" y=\"136\" text-anchor=\"middle\" font-size=\"8\" fill=\"#1b5e20\">G</text>\n<line x1=\"260\" y1=\"124\" x2=\"292\" y2=\"124\" stroke=\"#c0392b\" stroke-width=\"2\"/>\n<line x1=\"260\" y1=\"142\" x2=\"292\" y2=\"142\" stroke=\"#c0392b\" stroke-width=\"2\"/>\n<text x=\"308\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" fill=\"#c0392b\">Power</text>\n<text x=\"308\" y=\"134\" text-anchor=\"middle\" font-size=\"10\" fill=\"#c0392b\">lines</text>\n<text x=\"165\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" fill=\"#37474f\">Falling water turns T (turbine), which turns G (generator).</text>\n</svg>",
         "keyPoints": [
           "Electricity from flowing or falling water.",
           "Dam, reservoir, penstock, turbines, generators.",
@@ -4736,7 +4775,7 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-graphs-line-graphs": {
         "subtopicId": "geo-graphs-line-graphs",
-        "note": "A line graph joins a series of data points with a line. It shows continuous change over time or distance.\n\n- In geography it is used for temperature, population, employment, imports, exports and tourist arrivals.\n- The horizontal axis is usually time; the vertical axis is the value measured.\n- A single line shows one item; a multiple line graph compares two or more items over the same period, such as students in different year groups over 20 years.\n- It is good for showing rises, falls and ups and downs; the steepness of the line shows the rate of change.\n- It needs continuous data; points must be plotted well and joined in order.\n- Examples: world population growth, Nigerian crude oil production, population growth and yearly rainfall totals.\n\nLIMIT: it is not good for items that have no order or for comparing single values at one time.",
+        "note": "A line graph joins a series of data points with a line. It shows continuous change over time or distance.\n\n- In geography it is used for temperature, population, employment, imports, exports and tourist arrivals.\n- The horizontal axis is usually time; the vertical axis is the value measured.\n- A single line shows one item; a multiple line graph compares two or more items over the same period, such as students in different year groups over 20 years.\n- It is good for showing rises, falls and ups and downs; the steepness of the line shows the rate of change.\n- It needs continuous data; points must be plotted well and joined in order.\n- Examples: world population growth, Nigerian crude oil production, population growth and yearly rainfall totals.\n\nLIMIT: it is not good for items that have no order or for comparing single values at one time.\n\n<svg viewBox=\"0 0 310 175\" width=\"310\" height=\"175\" role=\"img\" aria-label=\"Line graph of monthly rainfall\">\n<rect width=\"310\" height=\"175\" fill=\"#f7fbfd\"/>\n<line x1=\"45\" y1=\"20\" x2=\"45\" y2=\"140\" stroke=\"#37474f\" stroke-width=\"2\"/>\n<line x1=\"45\" y1=\"140\" x2=\"285\" y2=\"140\" stroke=\"#37474f\" stroke-width=\"2\"/>\n<polyline points=\"60,120 95,105 130,82 165,92 200,62 235,45 265,38\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"2.5\"/>\n<circle cx=\"60\" cy=\"120\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"95\" cy=\"105\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"130\" cy=\"82\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"165\" cy=\"92\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"200\" cy=\"62\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"235\" cy=\"45\" r=\"3\" fill=\"#1565c0\"/><circle cx=\"265\" cy=\"38\" r=\"3\" fill=\"#1565c0\"/>\n<text x=\"60\" y=\"155\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">Jan</text>\n<text x=\"95\" y=\"155\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">Feb</text>\n<text x=\"130\" y=\"155\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">Mar</text>\n<text x=\"165\" y=\"155\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">Apr</text>\n<text x=\"200\" y=\"155\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">May</text>\n<text x=\"235\" y=\"155\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">Jun</text>\n<text x=\"265\" y=\"155\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">Jul</text>\n<text x=\"14\" y=\"80\" font-size=\"10\" fill=\"#37474f\" transform=\"rotate(-90 14 80)\">Rainfall (mm)</text>\n<text x=\"165\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" fill=\"#455a64\">A line graph shows continuous change over time.</text>\n</svg>",
         "keyPoints": [
           "Joins points with a line.",
           "Shows change over time.",
@@ -4747,7 +4786,7 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-graphs-bar-graphs-charts": {
         "subtopicId": "geo-graphs-bar-graphs-charts",
-        "note": "Bar graphs (bar charts) use rectangular bars whose length or height is proportional to the value shown.\n\n- A simple column graph uses vertical bars for one item.\n- A simple bar graph uses horizontal bars to compare sizes between places or things at one time.\n- Bar graphs suit separate (discrete) data: plant species at different sites, or the population of states.\n- Bars must have gaps between them because the items are not connected.\n- They show data clearly and make comparisons easy.\n- They are not good for showing change over time or links between two sets of data.\n- A population pyramid is a special bar graph drawn sideways to show the age and sex of a population.\n- Examples: comparing farm output or school enrolment across states.",
+        "note": "Bar graphs (bar charts) use rectangular bars whose length or height is proportional to the value shown.\n\n- A simple column graph uses vertical bars for one item.\n- A simple bar graph uses horizontal bars to compare sizes between places or things at one time.\n- Bar graphs suit separate (discrete) data: plant species at different sites, or the population of states.\n- Bars must have gaps between them because the items are not connected.\n- They show data clearly and make comparisons easy.\n- They are not good for showing change over time or links between two sets of data.\n- A population pyramid is a special bar graph drawn sideways to show the age and sex of a population.\n- Examples: comparing farm output or school enrolment across states.\n\n<svg viewBox=\"0 0 310 175\" width=\"310\" height=\"175\" role=\"img\" aria-label=\"Bar chart of crop output\">\n<rect width=\"310\" height=\"175\" fill=\"#f7fbfd\"/>\n<line x1=\"45\" y1=\"20\" x2=\"45\" y2=\"140\" stroke=\"#37474f\" stroke-width=\"2\"/>\n<line x1=\"45\" y1=\"140\" x2=\"285\" y2=\"140\" stroke=\"#37474f\" stroke-width=\"2\"/>\n<rect x=\"65\" y=\"95\" width=\"30\" height=\"45\" fill=\"#42a5f5\"/>\n<rect x=\"115\" y=\"70\" width=\"30\" height=\"70\" fill=\"#66bb6a\"/>\n<rect x=\"165\" y=\"105\" width=\"30\" height=\"35\" fill=\"#ffb74d\"/>\n<rect x=\"215\" y=\"55\" width=\"30\" height=\"85\" fill=\"#8e44ad\"/>\n<text x=\"80\" y=\"155\" text-anchor=\"middle\" font-size=\"10\" fill=\"#37474f\">Yam</text>\n<text x=\"130\" y=\"155\" text-anchor=\"middle\" font-size=\"10\" fill=\"#37474f\">Maize</text>\n<text x=\"180\" y=\"155\" text-anchor=\"middle\" font-size=\"10\" fill=\"#37474f\">Rice</text>\n<text x=\"230\" y=\"155\" text-anchor=\"middle\" font-size=\"10\" fill=\"#37474f\">Cassava</text>\n<text x=\"165\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" fill=\"#455a64\">Bars compare amounts at one time.</text>\n</svg>",
         "keyPoints": [
           "Bars show value by length or height.",
           "Vertical bars (columns) or horizontal bars.",
@@ -4758,7 +4797,7 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-graphs-pie-charts-graphs": {
         "subtopicId": "geo-graphs-pie-charts-graphs",
-        "note": "A pie chart is a circle divided into slices (sectors) that show the share or percentage of each part in a whole.\n\n- The full circle is 100%, or 360 degrees.\n- Each slice is drawn so that its angle matches its percentage: degrees = percentage x 360 / 100.\n- A bigger slice means a bigger share of the whole.\n- Pie charts are read clockwise; data must be changed to degrees before drawing.\n- Uses: the share of Nigeria's export earnings from crude oil, gas, cocoa and others; the share of workers in farming, industry and services.\n- Slices show size directly, so they are easy to read.\n- Limits: hard to read with many slices or slices of nearly equal size; best for a few items at one time.",
+        "note": "A pie chart is a circle divided into slices (sectors) that show the share or percentage of each part in a whole.\n\n- The full circle is 100%, or 360 degrees.\n- Each slice is drawn so that its angle matches its percentage: degrees = percentage x 360 / 100.\n- A bigger slice means a bigger share of the whole.\n- Pie charts are read clockwise; data must be changed to degrees before drawing.\n- Uses: the share of Nigeria's export earnings from crude oil, gas, cocoa and others; the share of workers in farming, industry and services.\n- Slices show size directly, so they are easy to read.\n- Limits: hard to read with many slices or slices of nearly equal size; best for a few items at one time.\n\n<svg viewBox=\"0 0 320 170\" width=\"320\" height=\"170\" role=\"img\" aria-label=\"Pie chart with four sectors\">\n<rect width=\"320\" height=\"170\" fill=\"#f7fbfd\"/>\n<path d=\"M 95 80 L 95 35 A 45 45 0 0 1 140 80 Z\" fill=\"#42a5f5\" stroke=\"#ffffff\"/>\n<path d=\"M 95 80 L 140 80 A 45 45 0 0 1 95 125 Z\" fill=\"#66bb6a\" stroke=\"#ffffff\"/>\n<path d=\"M 95 80 L 95 125 A 45 45 0 0 1 56 102 Z\" fill=\"#ffb74d\" stroke=\"#ffffff\"/>\n<path d=\"M 95 80 L 56 102 A 45 45 0 0 1 95 35 Z\" fill=\"#e57373\" stroke=\"#ffffff\"/>\n<text x=\"95\" y=\"46\" text-anchor=\"middle\" font-size=\"10\" fill=\"#ffffff\">A</text>\n<text x=\"118\" y=\"105\" text-anchor=\"middle\" font-size=\"10\" fill=\"#ffffff\">B</text>\n<text x=\"72\" y=\"103\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1f3d4a\">C</text>\n<text x=\"110\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" fill=\"#ffffff\">D</text>\n<rect x=\"185\" y=\"38\" width=\"14\" height=\"14\" fill=\"#42a5f5\"/><text x=\"205\" y=\"50\" font-size=\"11\" fill=\"#1f3d4a\">A: 25% (90°)</text>\n<rect x=\"185\" y=\"60\" width=\"14\" height=\"14\" fill=\"#66bb6a\"/><text x=\"205\" y=\"72\" font-size=\"11\" fill=\"#1f3d4a\">B: 25% (90°)</text>\n<rect x=\"185\" y=\"82\" width=\"14\" height=\"14\" fill=\"#ffb74d\"/><text x=\"205\" y=\"94\" font-size=\"11\" fill=\"#1f3d4a\">C: 16.7% (60°)</text>\n<rect x=\"185\" y=\"104\" width=\"14\" height=\"14\" fill=\"#e57373\"/><text x=\"205\" y=\"116\" font-size=\"11\" fill=\"#1f3d4a\">D: 33.3% (120°)</text>\n<text x=\"160\" y=\"158\" text-anchor=\"middle\" font-size=\"10\" fill=\"#455a64\">A full circle = 360° = 100%</text>\n</svg>",
         "keyPoints": [
           "Circle divided into slices.",
           "Full circle is 100% or 360 degrees.",
@@ -4780,7 +4819,7 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-graphs-star-graph": {
         "subtopicId": "geo-graphs-star-graph",
-        "note": "A star graph (star diagram) has rays that spread out from a centre point. The length of each ray is proportional to the value it stands for, and the shape looks like a star.\n\n- It shows the distribution or size of a thing by direction, month, place or group.\n- No need to calculate percentages or ratios; it uses the actual figures.\n- Each ray may stand for a direction (wind by direction), a month (rainfall round a station) or a place.\n- The pattern of ray lengths allows quick comparison.\n- Simple to draw and read.\n- Limits: less exact than bar graphs or line graphs.\n- Uses: wind roses and seasonal rainfall patterns.",
+        "note": "A star graph (star diagram) has rays that spread out from a centre point. The length of each ray is proportional to the value it stands for, and the shape looks like a star.\n\n- It shows the distribution or size of a thing by direction, month, place or group.\n- No need to calculate percentages or ratios; it uses the actual figures.\n- Each ray may stand for a direction (wind by direction), a month (rainfall round a station) or a place.\n- The pattern of ray lengths allows quick comparison.\n- Simple to draw and read.\n- Limits: less exact than bar graphs or line graphs.\n- Uses: wind roses and seasonal rainfall patterns.\n\n<svg viewBox=\"0 0 300 190\" width=\"300\" height=\"190\" role=\"img\" aria-label=\"Star graph of rainfall by month\">\n<rect width=\"300\" height=\"190\" fill=\"#f7fbfd\"/>\n<circle cx=\"150\" cy=\"88\" r=\"60\" fill=\"none\" stroke=\"#cfd8dc\"/>\n<line x1=\"150\" y1=\"88\" x2=\"150\" y2=\"20\" stroke=\"#90a4ae\"/>\n<line x1=\"150\" y1=\"88\" x2=\"218\" y2=\"88\" stroke=\"#90a4ae\"/>\n<line x1=\"150\" y1=\"88\" x2=\"150\" y2=\"156\" stroke=\"#90a4ae\"/>\n<line x1=\"150\" y1=\"88\" x2=\"82\" y2=\"88\" stroke=\"#90a4ae\"/>\n<line x1=\"150\" y1=\"88\" x2=\"198\" y2=\"40\" stroke=\"#cfd8dc\"/>\n<line x1=\"150\" y1=\"88\" x2=\"198\" y2=\"136\" stroke=\"#cfd8dc\"/>\n<line x1=\"150\" y1=\"88\" x2=\"102\" y2=\"136\" stroke=\"#cfd8dc\"/>\n<line x1=\"150\" y1=\"88\" x2=\"102\" y2=\"40\" stroke=\"#cfd8dc\"/>\n<polygon points=\"150,32 190,56 205,88 188,125 150,145 112,120 92,88 112,52\" fill=\"#90caf9\" fill-opacity=\"0.5\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n<text x=\"150\" y=\"14\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">N</text>\n<text x=\"224\" y=\"92\" font-size=\"9\" fill=\"#37474f\">E</text>\n<text x=\"150\" y=\"168\" text-anchor=\"middle\" font-size=\"9\" fill=\"#37474f\">S</text>\n<text x=\"66\" y=\"92\" font-size=\"9\" fill=\"#37474f\">W</text>\n<text x=\"240\" y=\"100\" font-size=\"10\" fill=\"#455a64\">Each ray shows</text>\n<text x=\"240\" y=\"113\" font-size=\"10\" fill=\"#455a64\">a value by</text>\n<text x=\"240\" y=\"126\" font-size=\"10\" fill=\"#455a64\">direction.</text>\n<text x=\"240\" y=\"139\" font-size=\"10\" fill=\"#455a64\">Ray length =</text>\n<text x=\"240\" y=\"152\" font-size=\"10\" fill=\"#455a64\">value.</text>\n<text x=\"150\" y=\"184\" text-anchor=\"middle\" font-size=\"10\" fill=\"#455a64\">Star graph: rays from a centre show values by direction.</text>\n</svg>",
         "keyPoints": [
           "Rays spread from a centre.",
           "Ray length shows value.",
@@ -4903,7 +4942,7 @@ ET.DATA.register("notes:jamb:geography", {
       },
       "geo-nigregions-niger-benue-trough": {
         "subtopicId": "geo-nigregions-niger-benue-trough",
-        "note": "The Niger-Benue Trough is a large sedimentary basin formed by the valleys of the Niger and Benue rivers, which join at Lokoja to make a Y-shaped lowland.\n\n- Marine sediments form most of the surface rock of much of the Benue Valley.\n- The area has wide fertile valleys for farming: sugar cane, beniseed, rice and soya beans.\n- Good sites for hydro-electric power: Kainji and Jebba on the Niger, and Shiroro on the Kaduna River.\n- Minerals: salt, limestone, iron ore and marble; limestone mining at Gboko supports cement making.\n- River transport on the Niger and Benue is an important economic activity.\n- The Niger-Benue confluence has tourism value.",
+        "note": "The Niger-Benue Trough is a large sedimentary basin formed by the valleys of the Niger and Benue rivers, which join at Lokoja to make a Y-shaped lowland.\n\n- Marine sediments form most of the surface rock of much of the Benue Valley.\n- The area has wide fertile valleys for farming: sugar cane, beniseed, rice and soya beans.\n- Good sites for hydro-electric power: Kainji and Jebba on the Niger, and Shiroro on the Kaduna River.\n- Minerals: salt, limestone, iron ore and marble; limestone mining at Gboko supports cement making.\n- River transport on the Niger and Benue is an important economic activity.\n- The Niger-Benue confluence has tourism value.\n\n<svg viewBox=\"0 0 280 180\" width=\"280\" height=\"180\" role=\"img\" aria-label=\"Confluence of the Niger and Benue rivers at Lokoja\">\n<rect width=\"280\" height=\"180\" fill=\"#f7fbfd\"/>\n<path d=\"M 40 15 Q 80 50 135 85\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"5\"/>\n<polygon points=\"135,85 125,83 130,75\" fill=\"#1565c0\"/>\n<path d=\"M 245 15 Q 200 50 135 85\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"5\"/>\n<polygon points=\"135,85 145,76 141,86\" fill=\"#1565c0\"/>\n<path d=\"M 135 85 Q 135 120 138 165\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"6\"/>\n<polygon points=\"138,165 132,155 144,155\" fill=\"#1565c0\"/>\n<circle cx=\"135\" cy=\"85\" r=\"6\" fill=\"#c0392b\"/>\n<text x=\"30\" y=\"34\" font-size=\"11\" fill=\"#0d47a1\">River Niger</text>\n<text x=\"200\" y=\"34\" font-size=\"11\" fill=\"#0d47a1\">River Benue</text>\n<text x=\"150\" y=\"78\" font-size=\"11\" fill=\"#c0392b\">Lokoja</text>\n<text x=\"150\" y=\"140\" font-size=\"10\" fill=\"#0d47a1\">Lower Niger</text>\n<text x=\"150\" y=\"154\" font-size=\"10\" fill=\"#0d47a1\">to the delta</text>\n<text x=\"140\" y=\"176\" text-anchor=\"middle\" font-size=\"9\" fill=\"#455a64\">The rivers join at Lokoja to form a Y-shaped lowland.</text>\n</svg>",
         "keyPoints": [
           "Y-shaped basin of the Niger and Benue, joined at Lokoja.",
           "Sedimentary rock, mainly marine, in the Benue Valley.",
